@@ -1,0 +1,200 @@
+[
+  {
+    "name": "Ashwagandha (Withania somnifera)",
+    "slug": "ashwagandha-withania-somnifera",
+    "query_term": "Withania somnifera",
+    "study_focus": "Stres yanıtı, kortizol düzeyi, uyku kalitesi ve fiziksel dayanıklılık",
+    "evidence_level": "MODERATE",
+    "summary": "Ayurvedik gelenekte adaptogen olarak sınıflandırılan, özellikle kortizol regülasyonu ve uyku kalitesi üzerine klinik çalışmaları bulunan bitkisel ekstre.",
+    "mechanism": "HPA (hipotalamik-hipofiz-adrenal) eksenini modüle ederek stres yanıtını düzenlediği ve GABAerjik sinyalizasyonu desteklediği düşünülmektedir.",
+    "safety_warnings": "TİTCK onaylı resmi sağlık beyanı bulunmamaktadır. Hamilelik, emzirme, otoimmün hastalıklar ve tiroit ilacı kullanımında hekime danışılmalıdır.",
+    "pubmed_studies": [
+      {
+        "pmid": "39348746",
+        "title": "Effects of Ashwagandha (Withania Somnifera) on stress and anxiety: A systematic review and meta-analysis.",
+        "journal": "Explore (NY)",
+        "pubdate": "2024 Nov-Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39348746/"
+      },
+      {
+        "pmid": "34559859",
+        "title": "Effect of Ashwagandha (Withania somnifera) extract on sleep: A systematic review and meta-analysis.",
+        "journal": "PLoS One",
+        "pubdate": "2021",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34559859/"
+      },
+      {
+        "pmid": "31517876",
+        "title": "An investigation into the stress-relieving and pharmacological actions of an ashwagandha (Withania somnifera) extract: A randomized, double-blind, placebo-controlled study.",
+        "journal": "Medicine (Baltimore)",
+        "pubdate": "2019 Sep",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31517876/"
+      }
+    ]
+  },
+  {
+    "name": "Berberin",
+    "slug": "berberin",
+    "query_term": "Berberine",
+    "study_focus": "Glukoz metabolizması, insülin duyarlılığı ve kan lipid profili",
+    "evidence_level": "MODERATE",
+    "summary": "Çeşitli bitkilerin kök ve kabuklarından elde edilen, karbonhidrat ve lipid metabolizması üzerindeki etkileri klinik çalışmalarda incelenen izokinolin alkaloidi.",
+    "mechanism": "Hücresel enerji sensörü olan AMPK (AMP-aktifleştirilmiş protein kinaz) enzimini aktive ederek glukoz alımını ve lipid oksidasyonunu etkiler.",
+    "safety_warnings": "TİTCK onaylı resmi sağlık beyanı bulunmamaktadır. Kan şekeri düşürücü ilaçlar ve CYP450 enzimleriyle metabolize olan ilaçlarla etkileşime girebilir.",
+    "pubmed_studies": [
+      {
+        "pmid": "34407851",
+        "title": "Comparative efficacy of oral insulin sensitizers metformin, thiazolidinediones, inositol, and berberine in improving endocrine and metabolic profiles in women with PCOS: a network meta-analysis.",
+        "journal": "Reprod Health",
+        "pubdate": "2021 Aug 18",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34407851/"
+      },
+      {
+        "pmid": "34956436",
+        "title": "The Effect of Berberine on Metabolic Profiles in Type 2 Diabetic Patients: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+        "journal": "Oxid Med Cell Longev",
+        "pubdate": "2021",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34956436/"
+      },
+      {
+        "pmid": "18442638",
+        "title": "Efficacy of berberine in patients with type 2 diabetes mellitus.",
+        "journal": "Metabolism",
+        "pubdate": "2008 May",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18442638/"
+      }
+    ]
+  },
+  {
+    "name": "N-Asetil Sistein (NAC)",
+    "slug": "n-asetil-sistein-nac",
+    "query_term": "N-acetylcysteine",
+    "study_focus": "Glutatyon sentezi, antioksidan kapasite ve solunum yolu mukolitik desteği",
+    "evidence_level": "STRONG",
+    "summary": "L-sistein amino asidinin asetillenmiş formu olup vücudun temel endojen antioksidanı olan glutatyonun öncüsüdür.",
+    "mechanism": "Hücre içi sistein havuzunu artırarak glutatyon (GSH) biyosentezini hızlandırır ve serbest radikallerin nötralizasyonuna katılır.",
+    "safety_warnings": "TİTCK onaylı resmi sağlık beyanı bulunmamaktadır. Nitrogliserin ve kan sulandırıcı ilaçlarla birlikte kullanımında dikkatli olunmalıdır.",
+    "pubmed_studies": [
+      {
+        "pmid": "32900213",
+        "title": "Effectiveness of N-acetylcysteine in autism spectrum disorders: A meta-analysis of randomized controlled trials.",
+        "journal": "Aust N Z J Psychiatry",
+        "pubdate": "2021 Feb",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32900213/"
+      },
+      {
+        "pmid": "39861414",
+        "title": "Efficacy of N-Acetylcysteine in Polycystic Ovary Syndrome: Systematic Review and Meta-Analysis.",
+        "journal": "Nutrients",
+        "pubdate": "2025 Jan 14",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39861414/"
+      },
+      {
+        "pmid": "38555190",
+        "title": "N-acetylcysteine Treatment in Chronic Obstructive Pulmonary Disease (COPD) and Chronic Bronchitis/Pre-COPD: Distinct Meta-analyses.",
+        "journal": "Arch Bronconeumol",
+        "pubdate": "2024 May",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38555190/"
+      }
+    ]
+  },
+  {
+    "name": "Kurkumin (Zerdeçal Ekstresi)",
+    "slug": "kurkumin-zerdecal-ekstresi",
+    "query_term": "Curcumin",
+    "study_focus": "Enflamatuar belirteçler, eklem konforu ve oksidatif stres",
+    "evidence_level": "MODERATE",
+    "summary": "Zerdeçal (Curcuma longa) rizomundan elde edilen, düşük oral biyoyararlanımı nedeniyle genellikle piperin veya lipozomal formlarla incelenen polifenol.",
+    "mechanism": "NF-κB sinyal yolağını ve COX-2 gibi pro-enflamatuar aracıları baskılayarak hücresel enflamasyon yanıtını modüle eder.",
+    "safety_warnings": "TİTCK onaylı resmi sağlık beyanı bulunmamaktadır. Safra kesesi taşı veya antikoagülan (kan sulandırıcı) kullanımı varsa hekime danışılmalıdır.",
+    "pubmed_studies": [
+      {
+        "pmid": "35935936",
+        "title": "Efficacy and Safety of Curcumin and Curcuma longa Extract in the Treatment of Arthritis: A Systematic Review and Meta-Analysis of Randomized Controlled Trial.",
+        "journal": "Front Immunol",
+        "pubdate": "2022",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35935936/"
+      },
+      {
+        "pmid": "27533649",
+        "title": "Efficacy of Turmeric Extracts and Curcumin for Alleviating the Symptoms of Joint Arthritis: A Systematic Review and Meta-Analysis of Randomized Clinical Trials.",
+        "journal": "J Med Food",
+        "pubdate": "2016 Aug",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27533649/"
+      },
+      {
+        "pmid": "9619120",
+        "title": "Influence of piperine on the pharmacokinetics of curcumin in animals and human volunteers.",
+        "journal": "Planta Med",
+        "pubdate": "1998 May",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9619120/"
+      }
+    ]
+  },
+  {
+    "name": "Koenzim Q10 (Ubikinol / Ubikinon)",
+    "slug": "koenzim-q10",
+    "query_term": "Coenzyme Q10",
+    "study_focus": "Mitokondriyal enerji üretimi (ATP), kardiyovasküler destek ve statin ilişkili kas yorgunluğu",
+    "evidence_level": "MODERATE",
+    "summary": "Hücrelerin mitokondriyal elektron taşıma zincirinde görev alan, yağda çözünen endojen koenzim.",
+    "mechanism": "Mitokondride ATP sentezinde elektron taşıyıcısı olarak görev yapar ve hücre membranlarını lipid peroksidasyonuna karşı korur.",
+    "safety_warnings": "TİTCK onaylı resmi sağlık beyanı bulunmamaktadır. Kan sulandırıcı (varfarin) ve tansiyon ilaçlarıyla etkileşim gösterebilir.",
+    "pubmed_studies": [
+      {
+        "pmid": "35365361",
+        "title": "ESPEN micronutrient guideline.",
+        "journal": "Clin Nutr",
+        "pubdate": "2022 Jun",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35365361/"
+      },
+      {
+        "pmid": "39129455",
+        "title": "Clinical evidence of coenzyme Q10 pretreatment for women with diminished ovarian reserve undergoing IVF/ICSI: a systematic review and meta-analysis.",
+        "journal": "Ann Med",
+        "pubdate": "2024 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39129455/"
+      },
+      {
+        "pmid": "39019217",
+        "title": "Antioxidants and Fertility in Women with Ovarian Aging: A Systematic Review and Meta-Analysis.",
+        "journal": "Adv Nutr",
+        "pubdate": "2024 Aug",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39019217/"
+      }
+    ]
+  },
+  {
+    "name": "L-Teanin",
+    "slug": "l-teanin",
+    "query_term": "L-theanine",
+    "study_focus": "Zihinsel odaklanma, alfa beyin dalgaları ve stres algısı",
+    "evidence_level": "LIMITED",
+    "summary": "Yeşil çay yapraklarında doğal olarak bulunan, sedasyon yaratmadan rahatlama ve odaklanma üzerindeki etkileri incelenen amino asit.",
+    "mechanism": "Kan-beyin bariyerini geçerek glutamat reseptörlerini modüle eder, GABA ve dopamin düzeylerini etkileyerek alfa dalga aktivitesini artırır.",
+    "safety_warnings": "TİTCK onaylı resmi sağlık beyanı bulunmamaktadır. Tansiyon düşürücü ilaçlarla birlikte kullanımında hekim görüşü alınmalıdır.",
+    "pubmed_studies": [
+      {
+        "pmid": "31623400",
+        "title": "Effects of L-Theanine Administration on Stress-Related Symptoms and Cognitive Functions in Healthy Adults: A Randomized Controlled Trial.",
+        "journal": "Nutrients",
+        "pubdate": "2019 Oct 3",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31623400/"
+      },
+      {
+        "pmid": "18681988",
+        "title": "The combined effects of L-theanine and caffeine on cognitive performance and mood.",
+        "journal": "Nutr Neurosci",
+        "pubdate": "2008 Aug",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18681988/"
+      },
+      {
+        "pmid": "18296328",
+        "title": "L-theanine, a natural constituent in tea, and its effect on mental state.",
+        "journal": "Asia Pac J Clin Nutr",
+        "pubdate": "2008",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18296328/"
+      }
+    ]
+  }
+]
