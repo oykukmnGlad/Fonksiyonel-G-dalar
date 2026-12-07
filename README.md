@@ -1,3 +1,5 @@
 # Sağlık Beyanları & Bileşen Rehberi
 
-TİTCK onaylı sağlık beyanları ile bilimsel araştırma aşamasındaki biyoaktif bileşenleri listeleyen ve arayan web uygulaması.
+Canlı Demo: https://oykukmnglad.github.io/Fonksiyonel-G-dalar/
+
+TİTCK onaylı sağlık beyanları ile bilimsel araştırma aşamasındaki biyoaktif bileşenleri listeleyen, arayan ve detaylandıran web uygulaması.

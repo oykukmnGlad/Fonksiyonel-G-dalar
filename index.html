@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sağlık Beyanları & Bileşen Rehberi</title>
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --card: #ffffff;
+      --text: #1f2328;
+      --muted: #59636e;
+      --border: #d0d7de;
+      --accent: #0969da;
+      --green-bg: #dafbe1;
+      --green-text: #1a7f37;
+      --amber-bg: #fff8c5;
+      --amber-text: #9a6700;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      background: #0d1117;
+      color: #fff;
+      padding: 24px 20px;
+      border-bottom: 1px solid #30363d;
+    }
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    header h1 { margin: 0 0 6px; font-size: 1.5rem; }
+    header p { margin: 0; color: #8b949e; font-size: 0.95rem; }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 20px 0;
+    }
+    input[type="search"], select {
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.95rem;
+      background: #fff;
+    }
+    input[type="search"] { flex: 1; min-width: 240px; }
+    .stats {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 16px;
+      padding-bottom: 40px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      cursor: pointer;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(31, 35, 40, 0.08);
+      border-color: var(--accent);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+      width: fit-content;
+    }
+    .badge.APPROVED_CLAIM { background: var(--green-bg); color: var(--green-text); }
+    .badge.UNDER_RESEARCH { background: var(--amber-bg); color: var(--amber-text); }
+    .card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+    .card p {
+      margin: 0 0 12px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .meta {
+      font-size: 0.8rem;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(13, 17, 23, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 100;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: #fff;
+      max-width: 760px;
+      width: 100%;
+      max-height: 88vh;
+      overflow-y: auto;
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 16px 40px rgba(0,0,0,0.2);
+    }
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+    }
+    .close-btn {
+      background: none;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 4px 10px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    .section-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin: 18px 0 8px;
+      color: var(--text);
+    }
+    .claim-box, .research-box {
+      background: #f6f8fa;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 10px;
+      font-size: 0.9rem;
+    }
+    .claim-tag {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+    .warning-box {
+      background: #ffebe9;
+      border: 1px solid #ff818266;
+      color: #82071e;
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Sağlık Beyanları & Bileşen Rehberi</h1>
+      <p>TİTCK onaylı sağlık beyanları ve bilimsel araştırma aşamasındaki biyoaktif bileşenler veritabanı</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="controls">
+      <input type="search" id="searchInput" placeholder="Bileşen, vitamin, mineral veya sağlık beyanı ara (örn: C vitamini, yorgunluk, melatonin)..." />
+      <select id="statusFilter">
+        <option value="">Tüm Bileşenler</option>
+        <option value="APPROVED_CLAIM">TİTCK Onaylı Beyanı Olanlar</option>
+        <option value="UNDER_RESEARCH">Araştırma Aşamasındakiler</option>
+      </select>
+    </div>
+
+    <div class="stats" id="statsText">Yükleniyor...</div>
+    <div class="grid" id="cardsGrid"></div>
+  </main>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal">
+      <div class="modal-header">
+        <div>
+          <span class="badge" id="modalBadge"></span>
+          <h2 id="modalTitle" style="margin:4px 0 0;"></h2>
+        </div>
+        <button class="close-btn" id="closeModal">✕</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script>
+    const API_BASE = "http://127.0.0.1:8000";
+    let staticData = null;
+
+    const searchInput = document.getElementById("searchInput");
+    const statusFilter = document.getElementById("statusFilter");
+    const cardsGrid = document.getElementById("cardsGrid");
+    const statsText = document.getElementById("statsText");
+    const modalBackdrop = document.getElementById("modalBackdrop");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalBadge = document.getElementById("modalBadge");
+    const modalBody = document.getElementById("modalBody");
+
+    function statusLabel(status) {
+      return status === "APPROVED_CLAIM" ? "TİTCK Onaylı Beyan" : "Araştırma Aşamasında";
+    }
+
+    async function ensureStaticData() {
+      if (!staticData) {
+        const res = await fetch("./docs/data.json");
+        staticData = await res.json();
+      }
+      return staticData;
+    }
+
+    async function loadIngredients() {
+      const q = searchInput.value.trim().toLocaleLowerCase("tr-TR");
+      const status = statusFilter.value;
+      const params = new URLSearchParams();
+      if (q) params.set("q", q);
+      if (status) params.set("status", status);
+
+      statsText.textContent = "Veriler getiriliyor...";
+      try {
+        const res = await fetch(`${API_BASE}/api/ingredients?${params.toString()}`);
+        if (!res.ok) throw new Error("API offline");
+        const data = await res.json();
+        statsText.textContent = `Toplam ${data.count} bileşen listeleniyor.`;
+        renderCards(data.items);
+      } catch (err) {
+        const all = await ensureStaticData();
+        const filtered = all.filter(item => {
+          if (status && item.regulatory_status !== status) return false;
+          if (!q) return true;
+          const inBasic = (item.name || "").toLocaleLowerCase("tr-TR").includes(q) ||
+                          (item.summary || "").toLocaleLowerCase("tr-TR").includes(q);
+          const inClaims = (item.official_claims || []).some(c =>
+            (c.claim_text || "").toLocaleLowerCase("tr-TR").includes(q) ||
+            (c.health_relation || "").toLocaleLowerCase("tr-TR").includes(q)
+          );
+          return inBasic || inClaims;
+        }).map(item => ({
+          ...item,
+          claim_count: (item.official_claims || []).length,
+          research_count: (item.research_summaries || []).length
+        }));
+        statsText.textContent = `Toplam ${filtered.length} bileşen listeleniyor.`;
+        renderCards(filtered);
+      }
+    }
+
+    function renderCards(items) {
+      cardsGrid.innerHTML = "";
+      if (!items.length) {
+        cardsGrid.innerHTML = "<p>Aramanızla eşleşen bileşen bulunamadı.</p>";
+        return;
+      }
+      items.forEach(item => {
+        const card = document.createElement("div");
+        card.className = "card";
+        const countInfo = item.claim_count > 0
+          ? `${item.claim_count} Resmi Sağlık Beyanı`
+          : `${item.research_count} Klinik Araştırma Özeti`;
+
+        card.innerHTML = `
+          <div>
+            <span class="badge ${item.regulatory_status}">${statusLabel(item.regulatory_status)}</span>
+            <h3>${item.name}</h3>
+            <p>${item.summary || "Detayları incelemek için tıklayın."}</p>
+          </div>
+          <div class="meta">${countInfo} →</div>
+        `;
+        card.onclick = () => openDetail(item.id);
+        cardsGrid.appendChild(card);
+      });
+    }
+
+    async function openDetail(id) {
+      let item;
+      try {
+        const res = await fetch(`${API_BASE}/api/ingredients/${id}`);
+        if (!res.ok) throw new Error("API offline");
+        item = await res.json();
+      } catch (err) {
+        const all = await ensureStaticData();
+        item = all.find(x => x.id === id);
+      }
+
+      modalBadge.className = `badge ${item.regulatory_status}`;
+      modalBadge.textContent = statusLabel(item.regulatory_status);
+      modalTitle.textContent = item.name;
+
+      let html = "";
+      if (item.summary) html += `<p>${item.summary}</p>`;
+      if (item.mechanism) {
+        html += `<div class="section-title">Etki Mekanizması</div><p style="font-size:0.9rem;">${item.mechanism}</p>`;
+      }
+
+      if (item.official_claims && item.official_claims.length) {
+        html += `<div class="section-title">TİTCK Resmi Sağlık Beyanları (${item.official_claims.length})</div>`;
+        item.official_claims.forEach(c => {
+          html += `
+            <div class="claim-box">
+              <div class="claim-tag">${c.annex} • Madde ${c.item_no} ${c.health_relation ? `• ${c.health_relation}` : ""}</div>
+              <div><strong>Beyan:</strong> ${c.claim_text}</div>
+              ${c.condition_text ? `<div style="margin-top:6px; color:#59636e;"><strong>Kullanım Koşulu:</strong> ${c.condition_text}</div>` : ""}
+            </div>
+          `;
+        });
+      }
+
+      if (item.research_summaries && item.research_summaries.length) {
+        html += `<div class="section-title">Bilimsel Araştırma Özetleri (${item.research_summaries.length})</div>`;
+        item.research_summaries.forEach(r => {
+          html += `
+            <div class="research-box">
+              <div class="claim-tag">${r.study_focus || "Klinik Çalışma"} • Kanıt Düzeyi: ${r.evidence_level || "-"}</div>
+              <div>${r.clinical_notes || ""}</div>
+              ${r.pubmed_reference ? `<div style="margin-top:6px; font-size:0.8rem; color:#59636e;">Referans: ${r.pubmed_reference}</div>` : ""}
+            </div>
+          `;
+        });
+      }
+
+      if (item.safety_warnings) {
+        html += `<div class="section-title">Güvenlik & Kullanım Uyarıları</div><div class="warning-box">${item.safety_warnings}</div>`;
+      }
+
+      modalBody.innerHTML = html;
+      modalBackdrop.classList.add("open");
+    }
+
+    document.getElementById("closeModal").onclick = () => modalBackdrop.classList.remove("open");
+    modalBackdrop.onclick = (e) => { if (e.target === modalBackdrop) modalBackdrop.classList.remove("open"); };
+
+    let debounceTimer;
+    searchInput.addEventListener("input", () => {
+      clearTimeout(debounceTimer);
+      debounceTimer = setTimeout(loadIngredients, 250);
+    });
+    statusFilter.addEventListener("change", loadIngredients);
+
+    loadIngredients();
+  </script>
+</body>
+</html>

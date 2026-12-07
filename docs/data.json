@@ -1,0 +1,3080 @@
+[
+  {
+    "id": 1,
+    "name": "%100 ksilitolle tatlandırılmış sakız",
+    "slug": "100-ksilitolle-tatlandirilmis-sakiz",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 217,
+        "annex": "Ek-2",
+        "item_no": 7,
+        "claim_text": "%100 ksilitolle tatlandırılmış sakız diş plağını azaltır. Diş plağının (tartar) artması çocuklarda çürük oluşumunda bir risk faktörüdür.",
+        "condition_text": "Tüketiciye, faydalı etkinin yemeklerden sonra günde en az 3 kez %100 ksilitollü 2-3 g sakız alındığında sağlanacağı bilgisi verilir.",
+        "health_relation": ""
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 2,
+    "name": "A Vitamini",
+    "slug": "a-vitamini",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 143,
+        "annex": "Ek-1",
+        "item_no": 143,
+        "claim_text": "A vitamini normal demir metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki A vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Demir metabolizması"
+      },
+      {
+        "id": 144,
+        "annex": "Ek-1",
+        "item_no": 144,
+        "claim_text": "A vitamini normal mukozanın korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki A vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal mukozanın ve cildin korunması"
+      },
+      {
+        "id": 145,
+        "annex": "Ek-1",
+        "item_no": 145,
+        "claim_text": "A vitamini normal cildin korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki A vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal mukozanın ve cildin korunması"
+      },
+      {
+        "id": 146,
+        "annex": "Ek-1",
+        "item_no": 146,
+        "claim_text": "A vitamini normal görme yetisinin korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki A vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal görme yetisinin korunması"
+      },
+      {
+        "id": 147,
+        "annex": "Ek-1",
+        "item_no": 147,
+        "claim_text": "A vitamini bağışıklık sisteminin normal fonksiyonuna katkıda bulunur.",
+        "condition_text": "Üründeki A vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Bağışıklık sisteminin normal fonksiyonlarının korunması"
+      },
+      {
+        "id": 148,
+        "annex": "Ek-1",
+        "item_no": 148,
+        "claim_text": "A vitaminin hücre özelleşmesinde görevi vardır.",
+        "condition_text": "Üründeki A vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Hücre farklılaşması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 3,
+    "name": "Aktif kömür",
+    "slug": "aktif-komur",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 2,
+        "annex": "Ek-1",
+        "item_no": 2,
+        "claim_text": "Aktif kömür, yemekten sonra oluşan aşırı gazın azalmasına katkıda bulunur.",
+        "condition_text": "Ürünün bir porsiyonunun 1 g aktif kömür içermesi gerekir. Tüketiciye faydalı etkinin, öğünden en az 30 dakika önce 1 g ve öğünden hemen sonra 1 g alındığında sağlanacağı bilgisi verilir.",
+        "health_relation": "Bağırsakta aşırı gaz birikiminin azalması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 4,
+    "name": "Alfa linolenik asit (ALA)",
+    "slug": "alfa-linolenik-asit-ala",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 1,
+        "annex": "Ek-1",
+        "item_no": 1,
+        "claim_text": "ALA normal kan kolesterol düzeyinin korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki ALA miktarının Ek-4’te yer alan omega 3-yağ asitleri ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir. Tüketiciye, faydalı etkinin, günde 2 g ALA alındığında sağlanacağı bilgisi verilir.",
+        "health_relation": "Normal kan kolesterol düzeyinin korunması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 5,
+    "name": "Alfa-linolenik asit (ALA) ve linoleik asit (LA), elzem yağ asitleri",
+    "slug": "alfa-linolenik-asit-ala-ve-linoleik-asit-la-elzem-yag-asitleri",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 229,
+        "annex": "Ek-3",
+        "item_no": 6,
+        "claim_text": "Elzem yağ asitleri çocukların normal büyümesi ve gelişimi için gereklidir.",
+        "condition_text": "Tüketiciye, faydalı etkinin günde 2 g alfa-linolenik asit (ALA) ve 10 g linoleik asit (LA) alındığında sağlanacağı bilgisi verilir.",
+        "health_relation": ""
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 6,
+    "name": "Alfa-siklodekstrin",
+    "slug": "alfa-siklodekstrin",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 30,
+        "annex": "Ek-1",
+        "item_no": 30,
+        "claim_text": "Nişasta içeren öğünün bir kısmı olarak alfa-siklodekstrin tüketilmesi öğün sonrası kan glukoz artışının yavaşlamasına katkıda bulunur.",
+        "condition_text": "Öğünün bir parçası olarak, ürünün porsiyonunun her 50 g nişastada 5 g alfa-siklodekstrin içermesi gerekir. Tüketiciye,faydalı etkinin öğünün bir parçası olarak alfa-siklodekstrin alındığında sağlanacağı bilgisi verilir.",
+        "health_relation": "Öğün sonrası glisemik yanıtın azalması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 7,
+    "name": "Arabinoksilan (Buğday endosperminden üretilen)",
+    "slug": "arabinoksilan-bugday-endosperminden-uretilen",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 31,
+        "annex": "Ek-1",
+        "item_no": 31,
+        "claim_text": "Öğünün bir parçası olarak arabinoksilan tüketimi, öğün sonrası kan glukoz artışının yavaşlamasına katkıda bulunur.",
+        "condition_text": "Öğünün bir parçası olarak ürünün bir porsiyonunda kullanılabilir her 100 g karbonhidrat için buğday endospreminden elde edilen en az 8 g arabinoksilandan zengin (ağırlıkça en az %60) lif içermesi gerekir. Tüketiciye, faydalı etkinin öğünün bir parçası olarak buğday endospreminden elde edilen arabinoksilandan zengin lif tüketilmesine bağlı olduğu bilgisi verilir.",
+        "health_relation": "Öğün sonrası glisemik yanıtta azalma"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 8,
+    "name": "Arpa beta-glukanları",
+    "slug": "arpa-beta-glukanlari",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 216,
+        "annex": "Ek-2",
+        "item_no": 6,
+        "claim_text": "Arpa beta-glukanları kan kolesterolünü azaltır/düşürür. Yüksek kolesterol koroner kalp hastalığının gelişiminde bir risk faktörüdür.",
+        "condition_text": "Tüketiciye, faydalı etkinin günde 3 g arpa beta-glukanları alındığında sağlanacağı bilgisi verilir. Ürünün bir porsiyonunun en az 1 g arpa beta-glukanı içermesi gerekir.",
+        "health_relation": ""
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 9,
+    "name": "Arpa tanesi lifi",
+    "slug": "arpa-tanesi-lifi",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 3,
+        "annex": "Ek-1",
+        "item_no": 3,
+        "claim_text": "Arpa tanesi lifi dışkı hacminin artmasına katkıda bulunur.",
+        "condition_text": "Üründeki lif miktarının, Ek-4’te yer alan “YÜKSEK LİF” beslenme beyanı koşuluna uygun olması gerekir.",
+        "health_relation": "Dışkı hacminin artması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 86,
+    "name": "Ashwagandha (Withania somnifera)",
+    "slug": "ashwagandha-withania-somnifera",
+    "regulatory_status": "UNDER_RESEARCH",
+    "summary": "Ayurvedik gelenekte adaptogen olarak sınıflandırılan, özellikle kortizol regülasyonu ve uyku kalitesi üzerine klinik çalışmaları bulunan bitkisel ekstre.",
+    "mechanism": "HPA (hipotalamik-hipofiz-adrenal) eksenini modüle ederek stres yanıtını düzenlediği ve GABAerjik sinyalizasyonu desteklediği düşünülmektedir.",
+    "safety_warnings": "TİTCK onaylı resmi sağlık beyanı bulunmamaktadır. Hamilelik, emzirme, otoimmün hastalıklar ve tiroit ilacı kullanımında hekime danışılmalıdır.",
+    "official_claims": [],
+    "research_summaries": [
+      {
+        "id": 1,
+        "study_focus": "Stres yanıtı, kortizol düzeyi, uyku kalitesi ve fiziksel dayanıklılık",
+        "evidence_level": "MODERATE",
+        "clinical_notes": "Effects of Ashwagandha (Withania Somnifera) on stress and anxiety: A systematic review and meta-analysis. (Explore (NY), 2024 Nov-Dec)",
+        "pubmed_reference": "https://pubmed.ncbi.nlm.nih.gov/39348746/"
+      },
+      {
+        "id": 2,
+        "study_focus": "Stres yanıtı, kortizol düzeyi, uyku kalitesi ve fiziksel dayanıklılık",
+        "evidence_level": "MODERATE",
+        "clinical_notes": "Effect of Ashwagandha (Withania somnifera) extract on sleep: A systematic review and meta-analysis. (PLoS One, 2021)",
+        "pubmed_reference": "https://pubmed.ncbi.nlm.nih.gov/34559859/"
+      },
+      {
+        "id": 3,
+        "study_focus": "Stres yanıtı, kortizol düzeyi, uyku kalitesi ve fiziksel dayanıklılık",
+        "evidence_level": "MODERATE",
+        "clinical_notes": "An investigation into the stress-relieving and pharmacological actions of an ashwagandha (Withania somnifera) extract: A randomized, double-blind, placebo-controlled study. (Medicine (Baltimore), 2019 Sep)",
+        "pubmed_reference": "https://pubmed.ncbi.nlm.nih.gov/31517876/"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "B12 vitamini",
+    "slug": "b12-vitamini",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 149,
+        "annex": "Ek-1",
+        "item_no": 149,
+        "claim_text": "B12 vitamini normal enerji oluşum metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki B12 vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Enerji oluşum metabolizması"
+      },
+      {
+        "id": 150,
+        "annex": "Ek-1",
+        "item_no": 150,
+        "claim_text": "B12 vitamini sinir sisteminin normal işleyişine katkıda bulunur.",
+        "condition_text": "Üründeki B12 vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Sinir sisteminin işlevi"
+      },
+      {
+        "id": 151,
+        "annex": "Ek-1",
+        "item_no": 151,
+        "claim_text": "B12 vitamini normal homosistein metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki B12 vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal homosistein metabolizmasına katkısı"
+      },
+      {
+        "id": 152,
+        "annex": "Ek-1",
+        "item_no": 152,
+        "claim_text": "B12 vitamini normal kırmızı kan hücresi oluşumuna katkıda bulunur.",
+        "condition_text": "Üründeki B12 vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kırmızı kan hücresi oluşumu"
+      },
+      {
+        "id": 153,
+        "annex": "Ek-1",
+        "item_no": 153,
+        "claim_text": "B12 vitamini bağışıklık sisteminin normal fonksiyonuna katkıda bulunur.",
+        "condition_text": "Üründeki B12 vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Bağışıklık sisteminin fonksiyonu"
+      },
+      {
+        "id": 154,
+        "annex": "Ek-1",
+        "item_no": 154,
+        "claim_text": "B12 vitamini yorgunluk ve bitkinliğin azalmasına katkıda bulunur.",
+        "condition_text": "Üründeki B12 vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Yorgunluk ve bitkinliğin azalması"
+      },
+      {
+        "id": 155,
+        "annex": "Ek-1",
+        "item_no": 155,
+        "claim_text": "B12 vitaminin hücre bölünmesinde görevi vardır.",
+        "condition_text": "Üründeki B12 vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Hücre bölünmesi"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 11,
+    "name": "B6 vitamini",
+    "slug": "b6-vitamini",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 156,
+        "annex": "Ek-1",
+        "item_no": 156,
+        "claim_text": "B6 vitamini normal sistein sentezine katkıda bulunur.",
+        "condition_text": "Üründeki B6 vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal sistein sentezine katkısı"
+      },
+      {
+        "id": 157,
+        "annex": "Ek-1",
+        "item_no": 157,
+        "claim_text": "B6 vitamini normal enerji oluşum metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki B6 vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal enerji oluşum metabolizmasına katkısı"
+      },
+      {
+        "id": 158,
+        "annex": "Ek-1",
+        "item_no": 158,
+        "claim_text": "B6 vitamini sinir sisteminin normal işleyişine katkıda bulunur.",
+        "condition_text": "Üründeki B6 vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Sinir sisteminin işlevi"
+      },
+      {
+        "id": 159,
+        "annex": "Ek-1",
+        "item_no": 159,
+        "claim_text": "B6 vitamini normal homosistenin metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki B6 vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal homosistenin metabolizmasına katkısı"
+      },
+      {
+        "id": 160,
+        "annex": "Ek-1",
+        "item_no": 160,
+        "claim_text": "B6 vitamini normal protein ve glikojen metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki B6 vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Protein ve glikojen metabolizması"
+      },
+      {
+        "id": 161,
+        "annex": "Ek-1",
+        "item_no": 161,
+        "claim_text": "B6 vitamini normal kırmızı kan hücreleri oluşumuna katkıda bulunur.",
+        "condition_text": "Üründeki B6 vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kırmızı kan hücresi oluşumu"
+      },
+      {
+        "id": 162,
+        "annex": "Ek-1",
+        "item_no": 162,
+        "claim_text": "B6 vitamini bağışıklık sisteminin normal fonksiyonuna katkıda bulunur.",
+        "condition_text": "Üründeki B6 vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Bağışıklık sisteminin fonksiyonu"
+      },
+      {
+        "id": 163,
+        "annex": "Ek-1",
+        "item_no": 163,
+        "claim_text": "B6 vitamini yorgunluk ve bitkinliğin azalmasına katkıda bulunur.",
+        "condition_text": "Üründeki B6 vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Yorgunluk ve bitkinliğin azalması"
+      },
+      {
+        "id": 164,
+        "annex": "Ek-1",
+        "item_no": 164,
+        "claim_text": "B6 vitamini hormonal aktivitenin düzenlemesine katkıda bulunur.",
+        "condition_text": "Üründeki B6 vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Hormonal aktivitenin düzenlenmesi"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 12,
+    "name": "Bakır",
+    "slug": "bakir",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 37,
+        "annex": "Ek-1",
+        "item_no": 37,
+        "claim_text": "Bakır normal bağ dokuların korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki bakır miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Bağ dokuların korunması"
+      },
+      {
+        "id": 38,
+        "annex": "Ek-1",
+        "item_no": 38,
+        "claim_text": "Bakır normal enerji oluşum metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki bakır miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal enerji oluşum metabolizmasına katkısı"
+      },
+      {
+        "id": 39,
+        "annex": "Ek-1",
+        "item_no": 39,
+        "claim_text": "Bakır sinir sisteminin normal işleyişine katkıda bulunur.",
+        "condition_text": "Üründeki bakır miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Sinir sisteminin normal işlevine katkısı"
+      },
+      {
+        "id": 40,
+        "annex": "Ek-1",
+        "item_no": 40,
+        "claim_text": "Bakır normal saç pigmentasyonuna katkıda bulunur.",
+        "condition_text": "Üründeki bakır miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal saç ve cilt pigmentasyonun korunması"
+      },
+      {
+        "id": 41,
+        "annex": "Ek-1",
+        "item_no": 41,
+        "claim_text": "Bakır vücutta normal demir taşınmasına katkıda bulunur.",
+        "condition_text": "Üründeki bakır miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Demir taşınması"
+      },
+      {
+        "id": 42,
+        "annex": "Ek-1",
+        "item_no": 42,
+        "claim_text": "Bakır normal cilt pigmentasyonuna katkıda bulunur.",
+        "condition_text": "Üründeki bakır miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Cilt ve saç pigmentasyonunun korunması"
+      },
+      {
+        "id": 43,
+        "annex": "Ek-1",
+        "item_no": 43,
+        "claim_text": "Bakır bağışıklık sisteminin normal fonksiyonuna katkıda bulunur.",
+        "condition_text": "Üründeki bakır miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Bağışıklık sisteminin normal fonksiyonunun korunması"
+      },
+      {
+        "id": 44,
+        "annex": "Ek-1",
+        "item_no": 44,
+        "claim_text": "Bakır hücrelerin oksidatif stresten korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki bakır miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "DNA, proteinler ve yağların oksidatif hasardan korunması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 87,
+    "name": "Berberin",
+    "slug": "berberin",
+    "regulatory_status": "UNDER_RESEARCH",
+    "summary": "Çeşitli bitkilerin kök ve kabuklarından elde edilen, karbonhidrat ve lipid metabolizması üzerindeki etkileri klinik çalışmalarda incelenen izokinolin alkaloidi.",
+    "mechanism": "Hücresel enerji sensörü olan AMPK (AMP-aktifleştirilmiş protein kinaz) enzimini aktive ederek glukoz alımını ve lipid oksidasyonunu etkiler.",
+    "safety_warnings": "TİTCK onaylı resmi sağlık beyanı bulunmamaktadır. Kan şekeri düşürücü ilaçlar ve CYP450 enzimleriyle metabolize olan ilaçlarla etkileşime girebilir.",
+    "official_claims": [],
+    "research_summaries": [
+      {
+        "id": 4,
+        "study_focus": "Glukoz metabolizması, insülin duyarlılığı ve kan lipid profili",
+        "evidence_level": "MODERATE",
+        "clinical_notes": "Comparative efficacy of oral insulin sensitizers metformin, thiazolidinediones, inositol, and berberine in improving endocrine and metabolic profiles in women with PCOS: a network meta-analysis. (Reprod Health, 2021 Aug 18)",
+        "pubmed_reference": "https://pubmed.ncbi.nlm.nih.gov/34407851/"
+      },
+      {
+        "id": 5,
+        "study_focus": "Glukoz metabolizması, insülin duyarlılığı ve kan lipid profili",
+        "evidence_level": "MODERATE",
+        "clinical_notes": "The Effect of Berberine on Metabolic Profiles in Type 2 Diabetic Patients: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. (Oxid Med Cell Longev, 2021)",
+        "pubmed_reference": "https://pubmed.ncbi.nlm.nih.gov/34956436/"
+      },
+      {
+        "id": 6,
+        "study_focus": "Glukoz metabolizması, insülin duyarlılığı ve kan lipid profili",
+        "evidence_level": "MODERATE",
+        "clinical_notes": "Efficacy of berberine in patients with type 2 diabetes mellitus. (Metabolism, 2008 May)",
+        "pubmed_reference": "https://pubmed.ncbi.nlm.nih.gov/18442638/"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Beta-glukanlar",
+    "slug": "beta-glukanlar",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 4,
+        "annex": "Ek-1",
+        "item_no": 4,
+        "claim_text": "Beta-glukanlar normal kan kolesterol düzeyinin korunmasına katkıda bulunur.",
+        "condition_text": "Ürünün bir porsiyonunda en az 1,0 g yulaf, yulaf kepeği, arpa, arpa kepeği veya bu kaynakların karışımından elde edilen beta-glukan içermesi gerekir. Tüketiciye, faydalı etkinin görülebilmesi için yulaf, yulaf kepeği, arpa, arpa kepeği veya bunların karışımlarından elde edilen beta-glukan tüketiminin en az 3 g/gün olması gerektiği bilgisi verilir.",
+        "health_relation": "Normal kan kolesterol düzeyinin korunması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 14,
+    "name": "Beta-glukanlar (Yulaf ve arpadan elde edilen)",
+    "slug": "beta-glukanlar-yulaf-ve-arpadan-elde-edilen",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 32,
+        "annex": "Ek-1",
+        "item_no": 32,
+        "claim_text": "Öğünün bir parçası olarak tüketilen yulaf veya arpadan elde edilen beta- glukanlar, öğün sonrası kan glikoz artışının yavaşlamasına katkıda bulunur.",
+        "condition_text": "Öğünün bir parçası olarak ürünün bir porsiyonunda kullanılabilir her 30 g’lık karbonhidratın en az 4 gramı yulaf veya arpadan elde edilmiş beta- glukan içermesi gerekir. Tüketiciye faydalı etkinin öğünün bir parçası olarak yulaf veya arpadan elde edilen beta-glukan tüketildiğinde sağlanacağı bilgisi verilir.",
+        "health_relation": "Öğün sonrası glisemik yanıtta azalma"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 15,
+    "name": "Betain",
+    "slug": "betain",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 5,
+        "annex": "Ek-1",
+        "item_no": 5,
+        "claim_text": "Betain normal homosistein metabolizmasına katkıda bulunur.",
+        "condition_text": "Ürünün bir porsiyonunun en az 500 mg betain içermesi gerekir. Tüketiciye, faydalı etkinin günde 1.5 g betain alındığında sağlanacağı bilgisi verilir. Tüketiciye, günde 4 gramdan fazla alındığında, kan kolesterol düzeyini belirgin şekilde arttırabileceği bilgisi verilir.",
+        "health_relation": "Normal homosistein metabolizmasına katkıda bulunma"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 16,
+    "name": "Biotin",
+    "slug": "biotin",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 6,
+        "annex": "Ek-1",
+        "item_no": 6,
+        "claim_text": "Biotin normal enerji oluşum metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki biotin miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Enerji oluşum metabolizması"
+      },
+      {
+        "id": 7,
+        "annex": "Ek-1",
+        "item_no": 7,
+        "claim_text": "Biotin sinir sisteminin normal işleyişine katkıda bulunur.",
+        "condition_text": "Üründeki biotin miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Sinir sisteminin işlevi"
+      },
+      {
+        "id": 8,
+        "annex": "Ek-1",
+        "item_no": 8,
+        "claim_text": "Biotin normal makrobesin ögeleri metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki biotin miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal makrobesin ögeleri metabolizmasına katkısı"
+      },
+      {
+        "id": 9,
+        "annex": "Ek-1",
+        "item_no": 9,
+        "claim_text": "Biotin normal saçın korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki biotin miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal saçın korunması"
+      },
+      {
+        "id": 10,
+        "annex": "Ek-1",
+        "item_no": 10,
+        "claim_text": "Biotin normal mukozanın korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki biotin miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal mukoza ve cildin korunması"
+      },
+      {
+        "id": 11,
+        "annex": "Ek-1",
+        "item_no": 11,
+        "claim_text": "Biotin normal cildin korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki biotin miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal mukoza ve cildin korunması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 17,
+    "name": "Bitki sterolleri ve bitki stanolleri",
+    "slug": "bitki-sterolleri-ve-bitki-stanolleri",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 107,
+        "annex": "Ek-1",
+        "item_no": 107,
+        "claim_text": "Bitki sterolleri veya stanolleri normal kan kolesterol düzeyinin korunmasına katkıda bulunur.",
+        "condition_text": "Tüketiciye, faydalı etkinin günde 0,8 g bitki sterol veya stanol alınması ile sağlanacağı bilgisi verilir.",
+        "health_relation": "Normal kan kolesterol konsantrasyonunun korunması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 18,
+    "name": "Bitkisel stanol esterleri",
+    "slug": "bitkisel-stanol-esterleri",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 219,
+        "annex": "Ek-2",
+        "item_no": 9,
+        "claim_text": "Bitkisel stanol esterleri kan kolesterolünü azaltır/düşürür. Yüksek kolesterol koroner kalp hastalığının gelişiminde bir risk faktörüdür.",
+        "condition_text": "Tüketiciye, faydalı etkinin günde 1,5-2,4 g bitkisel stanol alındığında sağlanacağı bilgisi verilir. Etkinin boyutu ile ilgili referans sadece sürülebilir yağlar, tereyağ, vb., süt ürünleri, mayonez ve salata sosları kategorisinde yer alan gıdalar için yapılır. Eğer etkinin boyutu belirtilecekse kolesterol düzeyinin ancak %7-10 arasında düşürülebileceği ve bu etkinin elde edilmesi için gerekli tüketim süresinin 2-3 hafta olduğu bilgisi tüketiciye verilir.",
+        "health_relation": ""
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 19,
+    "name": "Bitkisel steroller /bitkisel stanol esterleri",
+    "slug": "bitkisel-steroller-bitkisel-stanol-esterleri",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 220,
+        "annex": "Ek-2",
+        "item_no": 10,
+        "claim_text": "Bitkisel steroller ve bitkisel stanol esterleri kan kolesterolünü azaltır/düşürür. Yüksek kolesterol koroner kalp hastalığının gelişiminde bir risk faktörüdür.",
+        "condition_text": "Tüketiciye, faydalı etkinin günde 1,5-2,4 g bitkisel stanol alındığında sağlanacağı bilgisi verilir. Etkinin boyutu ile sadece sürülebilir yağlar, tereyağ, vb., süt ürünleri, mayonez ve salata sosları kategorisinde yer alan gıdalar için yapılır. Eğer etkinin boyutu belirtilecekse kolesterol düzeyinin ancak %7-10 arasında düşürülebileceği ve bu etkinin elde edilmesi için gerekli tüketim süresinin 2-3 hafta olduğu bilgisi tüketiciye verilir.",
+        "health_relation": ""
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 20,
+    "name": "Bitkisel steroller: bitkilerden ekstrakte edilen, serbest ya da gıda kalitesindeki yağ asitleri ile esterleştirilmiş steroller",
+    "slug": "bitkisel-steroller-bitkilerden-ekstrakte-edilen-serbest-ya-da-gida-kalitesindeki-yag-asitleri-ile-esterlestirilmis-steroller",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 221,
+        "annex": "Ek-2",
+        "item_no": 11,
+        "claim_text": "Bitkisel steroller kan kolesterolünü azalttır/düşürür. Yüksek kolesterol koroner kalp hastalığının gelişiminde bir risk faktörüdür.",
+        "condition_text": "Tüketiciye, faydalı etkinin günde 1,5-2,4 g bitkisel stanol alındığında sağlanacağı bilgisi verilir. Etkinin boyutu ile ilgili referans sadece sürülebilir yağlar, tereyağ, vb., süt ürünleri, mayonez ve salata sosları kategorisinde yer alan gıdalar için yapılır. Eğer etkinin boyutu belirtilecekse kolesterol düzeyinin ancak %7-10 arasında düşürülebileceği ve bu etkinin elde edilmesi için gerekli tüketim süresinin 2-3 hafta olduğu bilgisi tüketiciye verilir.",
+        "health_relation": ""
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 21,
+    "name": "Buğday kepeği lifi",
+    "slug": "bugday-kepegi-lifi",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 190,
+        "annex": "Ek-1",
+        "item_no": 190,
+        "claim_text": "Buğday kepeği lifi bağırsaktan geçişin hızlanmasına katkıda bulunur.",
+        "condition_text": "Üründeki lif miktarının, Ek-4’te yer alan “yüksek lif” beyanı için geçerli olan koşulu karşılaması gerekir. Tüketiciye, beyan edilen etkinin günde en az 10 g buğday kepeği lifi alındığında sağlanacağı bilgisi verilir.",
+        "health_relation": "Bağırsaktan geçiş süresinin kısaltılması"
+      },
+      {
+        "id": 191,
+        "annex": "Ek-1",
+        "item_no": 191,
+        "claim_text": "Buğday kepeği lifi dışkı hacminin artmasına katkıda bulunur.",
+        "condition_text": "Üründeki lif miktarının, Ek-4’te yer alan “yüksek lif” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Dışkı hacminin artması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 22,
+    "name": "C Vitamini",
+    "slug": "c-vitamini",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 165,
+        "annex": "Ek-1",
+        "item_no": 165,
+        "claim_text": "C vitamini yoğun fiziksel egzersiz sırasında ve sonrasında bağışıklık sisteminin normal fonksiyonunun korunmasına katkıda bulunur.",
+        "condition_text": "Ürünün günlük tüketim miktarının 200 mg C Vitamini içermesi gerekir. Tüketiciye, faydalı etkinin günlük tavsiye edilen C vitamini alımına ek olarak günde 200 mg daha C Vitamini alındığında sağlanacağı bilgisi verilir.",
+        "health_relation": "Yoğun fiziksel egzersiz sırasında ve sonrasında bağışıklık sisteminin fonksiyonu"
+      },
+      {
+        "id": 166,
+        "annex": "Ek-1",
+        "item_no": 166,
+        "claim_text": "C vitamini kan damarlarının normal fonksiyonu için gerekli olan normal kollajen oluşumuna katkıda bulunur.",
+        "condition_text": "Üründeki C vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kollajen oluşumu"
+      },
+      {
+        "id": 167,
+        "annex": "Ek-1",
+        "item_no": 167,
+        "claim_text": "C vitamini kemiklerin normal fonksiyonu için gerekli olan normal kollajen oluşumuna katkıda bulunur.",
+        "condition_text": "Üründeki C vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kollajen oluşumu"
+      },
+      {
+        "id": 168,
+        "annex": "Ek-1",
+        "item_no": 168,
+        "claim_text": "C vitamini kıkırdağın normal fonksiyonu için gerekli olan normal kollajen oluşumuna katkıda bulunur.",
+        "condition_text": "Üründeki C vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kollajen oluşumu"
+      },
+      {
+        "id": 169,
+        "annex": "Ek-1",
+        "item_no": 169,
+        "claim_text": "C vitamini diş etlerinin normal fonksiyonu için gerekli olan normal kollajen oluşumuna katkıda bulunur.",
+        "condition_text": "Üründeki C vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kollajen oluşumu"
+      },
+      {
+        "id": 170,
+        "annex": "Ek-1",
+        "item_no": 170,
+        "claim_text": "C vitamini cildin normal fonksiyonu için gerekli olan normal kollajen oluşumuna katkıda bulunur.",
+        "condition_text": "Üründeki C vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kollajen oluşumu"
+      },
+      {
+        "id": 171,
+        "annex": "Ek-1",
+        "item_no": 171,
+        "claim_text": "C vitamini dişlerin normal fonksiyonu için gerekli olan normal kollajen oluşumuna katkıda bulunur.",
+        "condition_text": "Üründeki C vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kollajen oluşumu"
+      },
+      {
+        "id": 172,
+        "annex": "Ek-1",
+        "item_no": 172,
+        "claim_text": "C vitamini normal enerji oluşum metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki C vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal enerji oluşum metabolizmasına katkısı"
+      },
+      {
+        "id": 173,
+        "annex": "Ek-1",
+        "item_no": 173,
+        "claim_text": "C vitamini sinir sisteminin normal işleyişine katkıda bulunur.",
+        "condition_text": "Üründeki C vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Sinir sisteminin işlevi"
+      },
+      {
+        "id": 174,
+        "annex": "Ek-1",
+        "item_no": 174,
+        "claim_text": "C vitamini bağışıklık sisteminin normal fonksiyonuna katkıda bulunur.",
+        "condition_text": "Üründeki C vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Bağışıklık sisteminin normal fonksiyonunun korunması"
+      },
+      {
+        "id": 175,
+        "annex": "Ek-1",
+        "item_no": 175,
+        "claim_text": "C vitamini hücrelerin oksidatif stresten korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki C vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "DNA, proteinler ve lipitlerin oksidatif hasardan korunması"
+      },
+      {
+        "id": 176,
+        "annex": "Ek-1",
+        "item_no": 176,
+        "claim_text": "C vitamini yorgunluk ve bitkinliğin azalmasına katkıda bulunur.",
+        "condition_text": "Üründeki C vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Yorgunluk ve bitkinliğin azalması"
+      },
+      {
+        "id": 177,
+        "annex": "Ek-1",
+        "item_no": 177,
+        "claim_text": "C vitamini E vitamininin indirgenmiş formunun yeniden oluşmasına katkıda bulunur.",
+        "condition_text": "Üründeki C vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "E vitamininin indirgenmiş formunun yeniden oluşması"
+      },
+      {
+        "id": 178,
+        "annex": "Ek-1",
+        "item_no": 178,
+        "claim_text": "C vitamini demir emilimini arttırır.",
+        "condition_text": "Üründeki C vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Hem olmayan demir emilimi"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 24,
+    "name": "Canlı yoğurt kültürleri/ mayası*",
+    "slug": "canli-yogurt-kulturleri-mayasi",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 76,
+        "annex": "Ek-1",
+        "item_no": 76,
+        "claim_text": "Yoğurt veya fermente süt içindeki canlı yoğurt kültürleri/mayası laktozu sindirme zorluğu çeken bireylerin laktoz sindirimini geliştirir * “kültür” yerine “maya” ifadesi de kullanılabilir.",
+        "condition_text": "Yoğurt veya fermente sütün 1 gramında en az 1.0x108 kob canlı mikroorganizma (Lactobacillus delbrueckii subsp. Bulgaricus ve Streptococcus thermophilus) bulunması gerekir.",
+        "health_relation": "Laktoz sindiriminin iyileştirilmesi"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 79,
+    "name": "Çavdar lifi",
+    "slug": "cavdar-lifi",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 128,
+        "annex": "Ek-1",
+        "item_no": 128,
+        "claim_text": "Çavdar lifi normal bağırsak fonksiyonuna katkıda bulunur.",
+        "condition_text": "Üründeki lif miktarının Ek-4’de yer alan “Yüksek Lif” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Bağırsak fonksiyonunda değişim"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 25,
+    "name": "Ceviz",
+    "slug": "ceviz",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 189,
+        "annex": "Ek-1",
+        "item_no": 189,
+        "claim_text": "Ceviz damarların esnekliğinin artmasına katkıda bulunur.",
+        "condition_text": "Ürünün günlük tüketim miktarının 30 g ceviz içermesi gerekir. Tüketiciye, faydalı etkinin günde 30g ceviz alındığında sağlanacağı bilgisi verilir.",
+        "health_relation": "Endotele bağlı damar genişlemesini kolaylaştırır."
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 80,
+    "name": "Çinko",
+    "slug": "cinko",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 192,
+        "annex": "Ek-1",
+        "item_no": 192,
+        "claim_text": "Çinko normal DNA sentezine katkıda bulunur.",
+        "condition_text": "Üründeki çinko miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "DNA sentezi ve hücre bölünmesi"
+      },
+      {
+        "id": 193,
+        "annex": "Ek-1",
+        "item_no": 193,
+        "claim_text": "Çinko, normal asit-baz metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki çinko miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Asit-baz metabolizması"
+      },
+      {
+        "id": 194,
+        "annex": "Ek-1",
+        "item_no": 194,
+        "claim_text": "Çinko, normal karbonhidrat metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki çinko miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal karbonhidrat metabolizmasına katkısı"
+      },
+      {
+        "id": 195,
+        "annex": "Ek-1",
+        "item_no": 195,
+        "claim_text": "Çinko normal makro besin ögeleri metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki çinko miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal makro besin ögeleri metabolizmasına katkısı"
+      },
+      {
+        "id": 196,
+        "annex": "Ek-1",
+        "item_no": 196,
+        "claim_text": "Çinko yağ asitlerinin normal metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki çinko miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal serum testesteron konsantrasyonunun korunması"
+      },
+      {
+        "id": 197,
+        "annex": "Ek-1",
+        "item_no": 197,
+        "claim_text": "Çinko A vitaminin normal metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki çinko miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "A vitamini metabolizması"
+      },
+      {
+        "id": 198,
+        "annex": "Ek-1",
+        "item_no": 198,
+        "claim_text": "Çinko normal protein sentezine katkıda bulunur.",
+        "condition_text": "Üründeki çinko miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal protein sentezine katkısı"
+      },
+      {
+        "id": 199,
+        "annex": "Ek-1",
+        "item_no": 199,
+        "claim_text": "Çinko normal kemiklerin korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki çinko miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kemiklerin korunması"
+      },
+      {
+        "id": 200,
+        "annex": "Ek-1",
+        "item_no": 200,
+        "claim_text": "Çinko normal saçın korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki çinko miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal saçın korunması"
+      },
+      {
+        "id": 201,
+        "annex": "Ek-1",
+        "item_no": 201,
+        "claim_text": "Çinko normal tırnakların korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki çinko miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal tırnakların korunması"
+      },
+      {
+        "id": 202,
+        "annex": "Ek-1",
+        "item_no": 202,
+        "claim_text": "Çinko normal cildin korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki çinko miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal cildin korunması"
+      },
+      {
+        "id": 203,
+        "annex": "Ek-1",
+        "item_no": 203,
+        "claim_text": "Çinko normal görme yetisinin korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki çinko miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Görme yetisinin korunması"
+      },
+      {
+        "id": 204,
+        "annex": "Ek-1",
+        "item_no": 204,
+        "claim_text": "Çinko bağışıklık sisteminin normal fonksiyonuna katkıda bulunur.",
+        "condition_text": "Üründeki çinko miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Bağışıklık sisteminin fonksiyonu"
+      },
+      {
+        "id": 205,
+        "annex": "Ek-1",
+        "item_no": 205,
+        "claim_text": "Çinko hücrelerin oksidatif stresten korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki Çinko miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "DNA, proteinler ve lipitlerin oksidatif hasardan korunması"
+      },
+      {
+        "id": 206,
+        "annex": "Ek-1",
+        "item_no": 206,
+        "claim_text": "Çinkonun hücre bölünmesinde görevi vardır.",
+        "condition_text": "Üründeki çinko miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "DNA sentezi ve hücre bölünmesi"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 26,
+    "name": "D vitamini",
+    "slug": "d-vitamini",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 179,
+        "annex": "Ek-1",
+        "item_no": 179,
+        "claim_text": "D vitamini kalsiyumun ve fosforun normal emilimine/kullanımına katkıda bulunur.",
+        "condition_text": "Üründeki D vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kalsiyum ve fosforun emilimi ve kullanımı ile normal kan kalsiyum konsantrasyonunun korunması"
+      },
+      {
+        "id": 180,
+        "annex": "Ek-1",
+        "item_no": 180,
+        "claim_text": "D vitamini normal kan kalsiyum düzeyine katkıda bulunur.”",
+        "condition_text": "Üründeki D vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kalsiyum ve fosforun emilimi ve kullanımı ile normal kan kalsiyum konsantrasyonunun korunması"
+      },
+      {
+        "id": 181,
+        "annex": "Ek-1",
+        "item_no": 181,
+        "claim_text": "D vitamini normal kemiklerin korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki D vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kemik ve dişlerin korunması"
+      },
+      {
+        "id": 182,
+        "annex": "Ek-1",
+        "item_no": 182,
+        "claim_text": "D vitamini normal kas fonksiyonunun korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki D vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal kas fonksiyonu"
+      },
+      {
+        "id": 183,
+        "annex": "Ek-1",
+        "item_no": 183,
+        "claim_text": "D vitamini normal dişlerin korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki D vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kemik ve dişlerin korunması"
+      },
+      {
+        "id": 184,
+        "annex": "Ek-1",
+        "item_no": 184,
+        "claim_text": "D vitamini bağışıklık sisteminin normal fonksiyonuna katkıda bulunur.",
+        "condition_text": "Üründeki D vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Bağışıklık sisteminin normal fonksiyonu ve enflamasyon yanıtı"
+      },
+      {
+        "id": 185,
+        "annex": "Ek-1",
+        "item_no": 185,
+        "claim_text": "D vitaminin hücre bölünmesinde görevi vardır.",
+        "condition_text": "Üründeki D vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Hücre bölünmesi"
+      },
+      {
+        "id": 213,
+        "annex": "Ek-2",
+        "item_no": 3,
+        "claim_text": "D vitamini kas güçsüzlüğüne bağlı duruş bozukluğu riskini azaltır. Duruş bozukluğu 60 yaş ve üstü kadın ve erkeklerdeki kemik kırıkları için bir risk faktörüdür.",
+        "condition_text": "Bu beyan sadece 60 yaş ve üstü kadın ve erkekler için üretilen, günlük tüketim miktarında en az 15 µg D vitamini içeren takviye edici gıdalarda kullanılır. Tüketiciye, faydalı etkinin tüm kaynaklardan günlük 20 µg D vitamini alındığında sağlanacağı bilgisi verilir.",
+        "health_relation": ""
+      },
+      {
+        "id": 233,
+        "annex": "Ek-3",
+        "item_no": 10,
+        "claim_text": "D vitamini, çocuklarda bağışıklık sisteminin normal işlevine katkıda bulunur.",
+        "condition_text": "Üründeki D vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": ""
+      },
+      {
+        "id": 234,
+        "annex": "Ek-3",
+        "item_no": 11,
+        "claim_text": "D vitamini çocuklarda normal büyüme ve kemik gelişimi için gereklidir.",
+        "condition_text": "Üründeki D vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": ""
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 27,
+    "name": "Demir",
+    "slug": "demir",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 67,
+        "annex": "Ek-1",
+        "item_no": 67,
+        "claim_text": "Demir normal enerji oluşum metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki demir miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal enerji oluşum metabolizmasına katkısı"
+      },
+      {
+        "id": 68,
+        "annex": "Ek-1",
+        "item_no": 68,
+        "claim_text": "Demir kırmızı kan hücrelerinin ve hemoglobinin normal oluşumuna katkıda bulunur.",
+        "condition_text": "Üründeki demir miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kırmızı kan hücrelerinin ve hemoglobinin oluşumu"
+      },
+      {
+        "id": 69,
+        "annex": "Ek-1",
+        "item_no": 69,
+        "claim_text": "Demir vücutta normal oksijen taşınmasına katkıda bulunur.",
+        "condition_text": "Üründeki demir miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Oksijen taşınması"
+      },
+      {
+        "id": 70,
+        "annex": "Ek-1",
+        "item_no": 70,
+        "claim_text": "Demir bağışıklık sisteminin normal fonksiyonuna katkıda bulunur.",
+        "condition_text": "Üründeki demir miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Bağışıklık sistemi fonksiyonları"
+      },
+      {
+        "id": 71,
+        "annex": "Ek-1",
+        "item_no": 71,
+        "claim_text": "Demir yorgunluğun ve bitkinliğin azalmasına katkıda bulunur.",
+        "condition_text": "Üründeki demir miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Yorgunluk ve bitkinliğin azalması"
+      },
+      {
+        "id": 72,
+        "annex": "Ek-1",
+        "item_no": 72,
+        "claim_text": "Demirin hücre bölünmesinde görevi vardır.",
+        "condition_text": "Üründeki demir miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Hücre bölünmesi"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 28,
+    "name": "Dirençli nişasta",
+    "slug": "direncli-nisasta",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 116,
+        "annex": "Ek-1",
+        "item_no": 116,
+        "claim_text": "Öğündeki sindirilebilir nişastanın dirençli nişasta ile yer değiştirmesi, öğün sonrası kan glukoz artışının yavaşlamasına katkıda bulunur.",
+        "condition_text": "Üründeki sindirilebilir nişastanın dirençli nişasta ile yer değiştirmesi sonucu dirençli nişastanın toplam nişasta içindeki miktarının en az %14 olması gerekir.",
+        "health_relation": "Öğün sonrası glisemik yanıtta azalma"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 29,
+    "name": "Dokosahekzaenoik asit (DHA)",
+    "slug": "dokosahekzaenoik-asit-dha",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 48,
+        "annex": "Ek-1",
+        "item_no": 48,
+        "claim_text": "DHA normal beyin fonksiyonlarının korunmasına katkıda bulunur.",
+        "condition_text": "Ürünün 100 gramı ve 100 kcal’sinin en az 40 mg DHA içermesi gerekir. Tüketiciye, faydalı etkinin günde 250 mg DHA alındığında sağlanacağı bilgisi verilir.",
+        "health_relation": "Normal beyin fonksiyonlarının korunması"
+      },
+      {
+        "id": 49,
+        "annex": "Ek-1",
+        "item_no": 49,
+        "claim_text": "DHA normal kan trigliserit seviyesinin korunmasına katkıda bulunur.",
+        "condition_text": "Ürünün günlük tüketim miktarının 2 g DHA içermesi ve DHA’nın Eikosapentaenoik asit (EPA) ile birlikte bulunması gerekir. Tüketiciye, faydalı etkinin günde 2 g DHA alındığında sağlanacağı bilgisi verilir. Beyanın takviye edici gıdalarda ve/veya zenginleştirilmiş gıdalarda kullanılması durumunda ilave günlük birleşik EPA ve DHA alımının 5 g’ı aşmaması gerektiği bilgisi de tüketiciye verilir. Bu beyan çocuklara yönelik ürünlerde kullanılamaz.",
+        "health_relation": "Normal(açlık) kan trigliserit konsantrasyonunun korunması"
+      },
+      {
+        "id": 50,
+        "annex": "Ek-1",
+        "item_no": 50,
+        "claim_text": "DHA normal görme yetisinin korunmasına katkıda bulunur.",
+        "condition_text": "Ürünün 100 gramı ve 100 kcal’sinin en az 40 mg DHA içermesi gerekir. Tüketiciye, faydalı etkinin günde 250 mg DHA alındığında sağlanacağı bilgisi verilir.",
+        "health_relation": "Normal görme yetisinin korunması"
+      },
+      {
+        "id": 227,
+        "annex": "Ek-3",
+        "item_no": 4,
+        "claim_text": "Dokosahekzaenoik asit (DHA)’in anne tarafından alınması fetusun ve emzirilen bebeklerin normal beyin gelişimine katkıda bulunur.",
+        "condition_text": "Ürünün günlük tüketim miktarının en az 200 mg DHA içermesi gerekir. Hamile ya da emziren kadınlarda faydalı etkinin, omega-3 yağ asitlerinin yetişkinler için önerilen günlük alım miktarına (örneğin 250 mg DHA ve EPA) ek olarak 200 mg DHA alındığında sağlanacağı bilgisi verilir.",
+        "health_relation": ""
+      },
+      {
+        "id": 228,
+        "annex": "Ek-3",
+        "item_no": 5,
+        "claim_text": "Dokosahekzaenoik asit (DHA)’in anne tarafından alınması fetusun ve emzirilen bebeklerin normal göz gelişimine katkıda bulunur.",
+        "condition_text": "Ürünün günlük tüketim miktarının en az 200 mg DHA içermesi gerekir. Hamile ya da emziren kadınlar da faydalı etkinin, omega-3 yağ asitlerinin yetişkinler için önerilen günlük alım miktarına (örneğin 250 mg DHA ve EPA) ek olarak 200 mg DHA alındığında sağlanacağı bilgisi verilir.",
+        "health_relation": ""
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 30,
+    "name": "Dokosahekzaenoik asit (DHA) ve Eikosapentaenoik asit (EPA)",
+    "slug": "dokosahekzaenoik-asit-dha-ve-eikosapentaenoik-asit-epa",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 46,
+        "annex": "Ek-1",
+        "item_no": 46,
+        "claim_text": "DHA ve EPA normal kan basıncının korunmasına katkıda bulunur.",
+        "condition_text": "Ürünün günlük tüketim miktarının 3 g EPA ve DHA içermesi gerekir. Tüketiciye, faydalı etkinin günde 3 g EPA ve DHA alındığında sağlanacağı bilgisi verilir. Beyanın takviye edici gıdalarda ve/veya zenginleştirilmiş gıdalarda kullanılması durumunda ilave günlük birleşik EPA ve DHA alımının 5 g’ı aşmaması gerektiği bilgisi de tüketiciye verilir. Bu beyan çocuklara yönelik ürünlerde kullanılamaz.",
+        "health_relation": "Normal kan basıncının korunması"
+      },
+      {
+        "id": 47,
+        "annex": "Ek-1",
+        "item_no": 47,
+        "claim_text": "DHA ve EPA normal kan trigliserit seviyesinin korunmasına katkıda bulunur.",
+        "condition_text": "Ürünün günlük tüketim miktarının 2 g EPA ve DHA içermesi gerekir. Tüketiciye, faydalı etkinin günde 2 g EPA ve DHA alındığında sağlanacağı bilgisi verilir. Beyanın takviye edici gıdalarda ve/veya zenginleştirilmiş gıdalarda kullanılması durumunda ilave günlük birleşik EPA ve DHA alımının 5 g’ı aşmaması gerektiği bilgisi de tüketiciye verilir. Bu beyan çocuklara yönelik ürünlerde kullanılamaz.",
+        "health_relation": "Normal (açlık) kan trigliserit konsantrasyonunun korunması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 31,
+    "name": "Dokozahekzaenoik asit (DHA)",
+    "slug": "dokozahekzaenoik-asit-dha",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 226,
+        "annex": "Ek-3",
+        "item_no": 3,
+        "claim_text": "Dokozahekzaenoik asit (DHA) alımı 12 aylığa kadar olan bebeklerin normal görme gelişimine katkıda bulunur.",
+        "condition_text": "Beyan devam formüllerinde kullanıldığında, üründeki DHA miktarının yağ asitleri toplamının en az % 0,3’ü olması gerekir. Tüketiciye, faydalı etkinin günde 100 mg DHA alındığında sağlanacağı bilgisi verilir.",
+        "health_relation": ""
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 32,
+    "name": "Doymuş yağ asidi düşük veya azaltılmış gıdalar",
+    "slug": "doymus-yag-asidi-dusuk-veya-azaltilmis-gidalar",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 114,
+        "annex": "Ek-1",
+        "item_no": 114,
+        "claim_text": "Doymuş yağ tüketiminin azaltılması normal kan kolesterol düzeyinin korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki doymuş yağ miktarının en az Ek-4’te yer alan düşük veya azaltılmış doymuş yağ beyan koşullarından birini karşılaması gerekir",
+        "health_relation": "Normal kan LDL-kolesterol konsantrasyonlarının korunması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 33,
+    "name": "E Vitamini",
+    "slug": "e-vitamini",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 186,
+        "annex": "Ek-1",
+        "item_no": 186,
+        "claim_text": "E vitamini hücrelerin oksidatif stresten korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki E vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "DNA, proteinler ve lipitlerin oksidatif hasardan korunması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 34,
+    "name": "Eikosapentaenoik asit ve Dokosahekzaenoik asit (EPA/DHA)",
+    "slug": "eikosapentaenoik-asit-ve-dokosahekzaenoik-asit-epa-dha",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 52,
+        "annex": "Ek-1",
+        "item_no": 52,
+        "claim_text": "EPA ve DHA kalbin normal fonksiyonuna katkıda bulunur.",
+        "condition_text": "Üründeki EPA ve DHA miktarı Ek-4’te yer alan omega 3- yağ asitleri ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir. Tüketiciye, faydalı etkinin; günde 250 mg EPA ve DHA alındığında sağlanacağı bilgisi verilir.",
+        "health_relation": "Normal kalp fonksiyonlarının korunması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 35,
+    "name": "Erik (Prunus domestica L.) bitki çeşidinden elde edilen kurutulmuş erik",
+    "slug": "erik-prunus-domestica-l-bitki-cesidinden-elde-edilen-kurutulmus-erik",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 51,
+        "annex": "Ek-1",
+        "item_no": 51,
+        "claim_text": "Kuru erik normal bağırsak fonksiyonuna katkıda bulunur.",
+        "condition_text": "Ürünün günlük tüketim miktarının 100 g kuru erik içermesi gerekir. Tüketiciye, faydalı etkinin günde 100 g kuru erik alındığında sağlanacağı bilgisi verilir.",
+        "health_relation": "Normal bağırsak fonksiyonunun korunması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 36,
+    "name": "Et veya Balık",
+    "slug": "et-veya-balik",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 90,
+        "annex": "Ek-1",
+        "item_no": 90,
+        "claim_text": "Et veya balık, demir içeren diğer gıdalarla birlikte tüketildiğinde demir emiliminin iyileşmesine katkıda bulunur.",
+        "condition_text": "Gıdanın bir porsiyonunda et veya balık miktarının en az 50 g olması gerekir. Tüketiciye faydalı etkinin, günde 50 g et veya balığın hem olmayan demir içeren gıda (lar) ile birlikte alınması ile sağlanacağı bilgisi verilir.",
+        "health_relation": "Hem olmayan demir emiliminin iyileştirilmesi"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 37,
+    "name": "Florür",
+    "slug": "florur",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 53,
+        "annex": "Ek-1",
+        "item_no": 53,
+        "claim_text": "Florür diş mineralizasyonunun korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki florür miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Diş mineralizasyonunun korunması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 38,
+    "name": "Folat",
+    "slug": "folat",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 54,
+        "annex": "Ek-1",
+        "item_no": 54,
+        "claim_text": "Folat hamilelik sırasında maternal dokuların gelişmesine katkıda bulunur.",
+        "condition_text": "Üründeki folat miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Hamilelik sırasında maternal doku gelişimi"
+      },
+      {
+        "id": 55,
+        "annex": "Ek-1",
+        "item_no": 55,
+        "claim_text": "Folat normal amino asit sentezine katkıda bulunur.",
+        "condition_text": "Üründeki folat miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal amino asit sentezine katkısı"
+      },
+      {
+        "id": 56,
+        "annex": "Ek-1",
+        "item_no": 56,
+        "claim_text": "Folat normal kan oluşumuna katkıda bulunur.",
+        "condition_text": "Üründeki folat miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kan oluşumu"
+      },
+      {
+        "id": 57,
+        "annex": "Ek-1",
+        "item_no": 57,
+        "claim_text": "Folat normal homosistein metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki folat miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Homosistein metabolizması"
+      },
+      {
+        "id": 58,
+        "annex": "Ek-1",
+        "item_no": 58,
+        "claim_text": "Folat bağışıklık sisteminin normal fonksiyonuna katkıda bulunur.",
+        "condition_text": "Üründeki folat miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Bağışıklık sistemi fonksiyonları"
+      },
+      {
+        "id": 59,
+        "annex": "Ek-1",
+        "item_no": 59,
+        "claim_text": "Folat yorgunluk ve bitkinliğin azalmasına katkıda bulunur.",
+        "condition_text": "Üründeki folat miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Yorgunluk ve bitkinliğin azalması"
+      },
+      {
+        "id": 60,
+        "annex": "Ek-1",
+        "item_no": 60,
+        "claim_text": "Folatın hücre bölünmesinde görevi vardır.",
+        "condition_text": "Üründeki folat miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Hücre bölünmesi"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 39,
+    "name": "Folik asit",
+    "slug": "folik-asit",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 215,
+        "annex": "Ek-2",
+        "item_no": 5,
+        "claim_text": "Takviye folik asit alımı, anne adayının folat düzeyini artırır. Düşük folat düzeyi, fetüsün gelişiminde nöral tüp kusurları için bir risk faktörüdür.",
+        "condition_text": "Bu beyan sadece günlük tüketim miktarında en az 400 µg folik asit içeren takviye edici gıdalarda kullanılır. Hamilelik dönemindeki tüketiciye faydalı etkinin, gebelikten en az 1 ay öncesi ve 3 ay sonrasına kadar takviye olarak günlük 400 µg folik asit alındığında sağlanacağı bilgisi verilir.",
+        "health_relation": ""
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 40,
+    "name": "Fosfor",
+    "slug": "fosfor",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 103,
+        "annex": "Ek-1",
+        "item_no": 103,
+        "claim_text": "Fosfor normal enerji oluşum metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki fosfor miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Enerji oluşum metabolizması"
+      },
+      {
+        "id": 104,
+        "annex": "Ek-1",
+        "item_no": 104,
+        "claim_text": "Fosfor hücre membranlarının normal fonksiyonuna katkıda bulunur.",
+        "condition_text": "Üründeki fosfor miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Hücre membranlarının fonksiyonu"
+      },
+      {
+        "id": 105,
+        "annex": "Ek-1",
+        "item_no": 105,
+        "claim_text": "Fosfor normal kemiklerin korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki fosfor miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal kemiklerin ve dişlerin korunması"
+      },
+      {
+        "id": 106,
+        "annex": "Ek-1",
+        "item_no": 106,
+        "claim_text": "Fosfor normal dişlerin korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki fosfor miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal kemiklerin ve dişlerin korunması"
+      },
+      {
+        "id": 231,
+        "annex": "Ek-3",
+        "item_no": 8,
+        "claim_text": "Fosfor çocuklarda normal büyüme ve kemik gelişimi için gereklidir.",
+        "condition_text": "Üründeki fosfor miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": ""
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 41,
+    "name": "Fruktoz",
+    "slug": "fruktoz",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 33,
+        "annex": "Ek-1",
+        "item_no": 33,
+        "claim_text": "Fruktoz içeren gıdaların tüketimi, sukroz ya da glukoz içeren gıdalara kıyasla kan glukoz artışının daha düşük olmasını sağlar.",
+        "condition_text": "Şekerle tatlandırılmış ürünlerde veya içeceklerde glukoz ve/veya sukrozun fruktoz ile yer değiştirmesiyle glukoz ve/veya sukroz içeriğinin en az %30 azaltılması gerekir.",
+        "health_relation": "Öğün sonrası glisemik yanıtın azalması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 42,
+    "name": "Guar gam",
+    "slug": "guar-gam",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 61,
+        "annex": "Ek-1",
+        "item_no": 61,
+        "claim_text": "Guar gam normal kan kolesterol düzeyinin korunmasına katkıda bulunur.",
+        "condition_text": "Ürünün günlük tüketim miktarındaki guar gam miktarının 10 g olması gerekir. Tüketiciye, faydalı etkinin günde 10 g guar gam alınması ile sağlanacağı bilgisi verilir. Yutma zorluğu olan bireylerde veya yetersiz sıvı ile alındığı durumlarda boğulma tehlikesi uyarısının yapılması ve guar gam’ın mideye ulaşmasını sağlamak için bol su ile alınmasının tavsiye edilmesi gerekir.",
+        "health_relation": "Normal kan kolesterol konsantrasyonunun korunması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 43,
+    "name": "Hidroksipropil metil selüloz (HPMC)",
+    "slug": "hidroksipropil-metil-seluloz-hpmc",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 29,
+        "annex": "Ek-1",
+        "item_no": 29,
+        "claim_text": "Hidroksipropil metil selülozun öğünle birlikte tüketilmesi öğün sonrası kan glukoz artışının yavaşlamasına katkıda bulunur.",
+        "condition_text": "Öğünün bir parçası olarak; ürünün porsiyonunda 4 g HPMC bulunması gerekir. Tüketiciye, faydalı etkinin öğünün bir parçası olarak günde 4 g HPMC alınması ile sağlanacağı bilgisi verilir. Yutma zorluğu olan bireylerde veya yetersiz sıvı ile alındığı durumlarda boğulma tehlikesi uyarısının yapılması ve HPMC ‘nin mideye ulaşmasını sağlamak için bol su ile alınmasının tavsiye edilmesi gerekir.",
+        "health_relation": "Öğün sonrası glisemik yanıtta azalma"
+      },
+      {
+        "id": 62,
+        "annex": "Ek-1",
+        "item_no": 62,
+        "claim_text": "Hidroksipropil metil selüloz normal kan kolesterol düzeyinin korunmasına katkıda bulunur.",
+        "condition_text": "Ürünün günlük tüketim miktarındaki HPMC miktarının 5 g olması gerekir. Tüketiciye, faydalı etkinin günde 5 g HPMC alınması ile sağlanacağı bilgisi verilir. Yutma zorluğu olan bireylerde veya yetersiz sıvı ile alındığı durumlarda boğulma tehlikesi uyarısının yapılması ve HPMC’nin mideye ulaşmasını sağlamak için bol su ile alınmasının tavsiye edilmesi gerekir.",
+        "health_relation": "Normal kan kolesterol konsantrasyonunun korunması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 82,
+    "name": "İyot",
+    "slug": "iyot",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 63,
+        "annex": "Ek-1",
+        "item_no": 63,
+        "claim_text": "İyot normal enerji oluşum metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki iyot miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal enerji oluşum metabolizmasına katkısı"
+      },
+      {
+        "id": 64,
+        "annex": "Ek-1",
+        "item_no": 64,
+        "claim_text": "İyot sinir sisteminin normal işleyişine katkıda bulunur.",
+        "condition_text": "Üründeki iyot miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal bilişsel ve nörolojik fonksiyonlara katkısı"
+      },
+      {
+        "id": 65,
+        "annex": "Ek-1",
+        "item_no": 65,
+        "claim_text": "İyot normal cildin korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki iyot miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Cildin korunması"
+      },
+      {
+        "id": 66,
+        "annex": "Ek-1",
+        "item_no": 66,
+        "claim_text": "İyot tiroid hormonlarının normal üretimine ve normal tiroid fonksiyonuna katkıda bulunur.",
+        "condition_text": "Üründeki iyot miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal tiroid fonksiyonları ve tiroid hormonlarının üretimine katkısı"
+      },
+      {
+        "id": 230,
+        "annex": "Ek-3",
+        "item_no": 7,
+        "claim_text": "İyot çocukların normal büyümesine katkıda bulunur.",
+        "condition_text": "Üründeki iyot miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": ""
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 44,
+    "name": "K vitamini",
+    "slug": "k-vitamini",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 187,
+        "annex": "Ek-1",
+        "item_no": 187,
+        "claim_text": "K vitamini normal kan pıhtılaşmasına katkıda bulunur.",
+        "condition_text": "Üründeki K vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kan pıhtılaşması"
+      },
+      {
+        "id": 188,
+        "annex": "Ek-1",
+        "item_no": 188,
+        "claim_text": "K vitamini normal kemiklerin korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki K vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kemiklerin korunması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 45,
+    "name": "Kalsiyum",
+    "slug": "kalsiyum",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 12,
+        "annex": "Ek-1",
+        "item_no": 12,
+        "claim_text": "Kalsiyum normal kan pıhtılaşmasına katkıda bulunur.",
+        "condition_text": "Üründeki kalsiyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kanın pıhtılaşması"
+      },
+      {
+        "id": 13,
+        "annex": "Ek-1",
+        "item_no": 13,
+        "claim_text": "Kalsiyum normal enerji oluşum metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki kalsiyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Enerji oluşum metabolizması"
+      },
+      {
+        "id": 14,
+        "annex": "Ek-1",
+        "item_no": 14,
+        "claim_text": "Kalsiyum normal kas fonksiyonuna katkıda bulunur.",
+        "condition_text": "Üründeki kalsiyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kas fonksiyonu ve sinir iletimi"
+      },
+      {
+        "id": 15,
+        "annex": "Ek-1",
+        "item_no": 15,
+        "claim_text": "Kalsiyum normal sinir iletimine katkıda bulunur.",
+        "condition_text": "Üründeki kalsiyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kas fonksiyonu ve sinir iletimi"
+      },
+      {
+        "id": 16,
+        "annex": "Ek-1",
+        "item_no": 16,
+        "claim_text": "Kalsiyum sindirim enzimlerinin normal fonksiyonuna katkıda bulunur.",
+        "condition_text": "Üründeki kalsiyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Sindirim enzimlerinin fonksiyonu"
+      },
+      {
+        "id": 17,
+        "annex": "Ek-1",
+        "item_no": 17,
+        "claim_text": "Kalsiyumun hücre bölünmesinde ve özelleşmesi sürecinde görevi vardır.",
+        "condition_text": "Üründeki kalsiyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Hücre bölünmesi ve farklılaşmasının düzenlenmesi"
+      },
+      {
+        "id": 18,
+        "annex": "Ek-1",
+        "item_no": 18,
+        "claim_text": "Kalsiyum normal kemiklerin korunması için gereklidir.",
+        "condition_text": "Üründeki kalsiyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal kemik ve dişlerin korunması"
+      },
+      {
+        "id": 19,
+        "annex": "Ek-1",
+        "item_no": 19,
+        "claim_text": "Kalsiyum normal dişlerin korunması için gereklidir.",
+        "condition_text": "Üründeki kalsiyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal kemik ve dişlerin korunması"
+      },
+      {
+        "id": 212,
+        "annex": "Ek-2",
+        "item_no": 2,
+        "claim_text": "Kalsiyum menopoz sonrası kadınlarda kemik minerallerinin kaybını azaltır. Düşük kemik mineral konsantrasyonu osteoporoza bağlı kemik kırıkları için bir risk faktörüdür.",
+        "condition_text": "Bu beyan sadece 50 yaş ve üstü kadınlar için üretilen, günlük tüketim miktarında en az 400 mg Kalsiyum içeren ürünlerde kullanılır. Tüketiciye, faydalı etkinin tüm kaynaklardan günlük 1200 mg Kalsiyum alındığında sağlanacağı bilgisi verilir.",
+        "health_relation": ""
+      },
+      {
+        "id": 225,
+        "annex": "Ek-3",
+        "item_no": 2,
+        "claim_text": "Kalsiyum çocukların kemiklerinin normal büyümesi ve gelişmesi için gereklidir.",
+        "condition_text": "Üründeki kalsiyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": ""
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 46,
+    "name": "Kalsiyum ve D vitamini",
+    "slug": "kalsiyum-ve-d-vitamini",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 211,
+        "annex": "Ek-2",
+        "item_no": 1,
+        "claim_text": "Kalsiyum ve D vitamini menopoz sonrası kadınlarda kemik minerallerinin kaybını azaltır. Düşük kemik mineral konsantrasyonu osteoporoza bağlı kemik kırıkları için bir risk faktörüdür.",
+        "condition_text": "Bu beyan sadece 50 yaş ve üstü kadınlar için üretilen, günlük tüketim miktarında en az 400 mg Kalsiyum ve 15 µg D vitamini içeren takviye edici gıdalarda kullanılır. Tüketiciye, faydalı etkinin tüm kaynaklardan günlük 1200 mg Kalsiyum ve 20 µg D vitamini alındığında sağlanacağı bilgisi verilir.",
+        "health_relation": ""
+      },
+      {
+        "id": 224,
+        "annex": "Ek-3",
+        "item_no": 1,
+        "claim_text": "Kalsiyum ve D vitamini çocukların kemiklerinin normal büyümesi ve gelişmesi için gereklidir.",
+        "condition_text": "Üründeki kalsiyum ve D vitamini miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": ""
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 47,
+    "name": "Karbamit içeren şekersiz sakız",
+    "slug": "karbamit-iceren-sekersiz-sakiz",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 139,
+        "annex": "Ek-1",
+        "item_no": 139,
+        "claim_text": "Karbamit içeren şekersiz sakız plak asitlerini karbamit içermeyen şekersiz sakızlardan daha etkili nötralize eder.",
+        "condition_text": "Sakızdaki şeker miktarının Ek-4’te yer alan şekersiz ile ilgili beyan için geçerli olan koşulu karşılaması gerekir. Şekersiz sakızın her parçasının en az 20 mg karbamit içermesi gerekir. Tüketiciye faydalı etkinin yiyecek ve içecek tüketiminden sonra en az 20 dakika çiğneme ile sağlanacağı bilgisi verilir.",
+        "health_relation": "Plak asitlerinin nötralizasyonu"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 48,
+    "name": "Karbonhidrat- elektrolit çözeltileri",
+    "slug": "karbonhidrat-elektrolit-cozeltileri",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 20,
+        "annex": "Ek-1",
+        "item_no": 20,
+        "claim_text": "Karbonhidrat-elektrolit çözeltileri uzun süreli dayanıklılık egzersizleri sırasındaki dayanıklılık performansının sürdürülmesine katkıda bulunur.",
+        "condition_text": "Karbonhidrat-elektrolit çözeltilerinin, her bir litresinin karbonhidratlardan gelen enerjisinin 80-350 kcal olması ve enerjinin en az %75’inin yüksek glisemik yanıtı uyaran glukoz, glukoz polimerleri ve sukroz gibi karbonhidratlardan sağlanması gerekir. Ek olarak, bu içeceklerin 20 mmol/L (460mg/L) - 50 mmol/L (1.159mg/L) arasında sodyum içermesi ve ozmolalitesinin 200-330 mOsm/kg su olması gerekir.",
+        "health_relation": "Dayanıklılık performansının sürdürülmesi"
+      },
+      {
+        "id": 21,
+        "annex": "Ek-1",
+        "item_no": 21,
+        "claim_text": "Karbonhidrat-elektrolit çözeltileri fiziksel egzersiz sırasında su emilimini arttırır.",
+        "condition_text": "Karbonhidrat-elektrolit çözeltilerinin, her bir litresinin karbonhidratlardan gelen enerjisinin 80-350 kcal olması ve enerjinin en az %75’inin yüksek glisemik yanıtı uyaran glukoz, glukoz polimerleri ve sukroz gibi karbonhidratlardan sağlanması gerekir. Ek olarak, bu içeceklerin 20 mmol/L (460mg/L) - 50 mmol/L (1.159mg/L) arasında sodyum içermesi ve ozmolalitesinin 200-330 mOsm/kg su olması gerekir.",
+        "health_relation": "Egzersiz sırasında su emiliminin arttırılması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 49,
+    "name": "Karbonhidratlar",
+    "slug": "karbonhidratlar",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 207,
+        "annex": "Ek-1",
+        "item_no": 207,
+        "claim_text": "Karbonhidratlar, iskelet kaslarındaki glikojen depolarının azalması ve kas yorulmasına sebep olan yüksek yoğunluklu ve/veya uzun süreli fiziksel egzersiz sonrası normal kas fonksiyonlarına (kasılma) katkıda bulunur.",
+        "condition_text": "Bu beyan sadece insanlar tarafından sindirilebilen karbonhidrat sağlayan gıdalar için kullanılır (polioller hariç). Tüketiciye, faydalı etkinin iskelet kaslarındaki glikojen depolarının azalması ve kas yorulmasına sebep olan yüksek yoğunluklu ve/veya uzun süreli fiziksel egzersizi takip eden ilk 4 saat ve en geç 6 saat içinde vücut ağırlığı başına bütün kaynaklardan toplam 4 g karbonhidrat alındığında sağlanacağı bilgisi verilir. Bu beyan sadece iskelet kaslarındaki glikojen depolarının azalması ve kas yorulmasına sebep olan yüksek yoğunluklu ve/veya uzun süreli fiziksel egzersiz yapan yetişkinlere yönelik gıdalarda kullanılır.",
+        "health_relation": "Normal kas fonksiyonu"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 50,
+    "name": "Kilo kontrolü için öğün yerini alan gıda",
+    "slug": "kilo-kontrolu-icin-ogun-yerini-alan-gida",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 135,
+        "annex": "Ek-1",
+        "item_no": 135,
+        "claim_text": "Enerjisi kısıtlı bir diyetin günde iki öğününü, öğün yerini alan gıda ile değiştirmek kilo kaybına katkıda bulunur.",
+        "condition_text": "Kimyasal indeks referans proteinin % 100'ünden düşükse, minimum protein seviyeleri buna uygun olarak artırılacaktır. Her durumda, proteinin kimyasal indeksi, referans proteinin %80'inden az olamaz. Her durumda, amino asitlerin eklenmesine yalnızca proteinlerin besin değerini iyileştirmek amacıyla ve yalnızca bu amaç için gerekli oranlarda izin verilir. 4. Vitaminler ve mineraller Bu Kılavuzun Ek-5’inde belirtilen öğün başına vitamin ve minerallerin beslenme referans değerlerinin miktarlarının en az %30'unu sağlamalıdır. Bu gereklilik florür, krom, klorür ve molibden için geçerli değildir. Gıdanın öğün başına sağladığı sodyum miktarı en az 172,5 mg olmalıdır. Gıdanın öğün başına sağladığı potasyum miktarı en az 500 mg olmalıdır.***",
+        "health_relation": "Bu beyanı kullanabilmek için ürünün aşağıdaki şartları sağlaması gerekir: 1. Enerji içeriği Enerji içeriği öğün başına 200 kcal'den (840 kJ) az ve 250 kcal'den (1046KJ) fazla olmamalıdır.** 2. Yağ içeriği ve bileşimi Yağdan elde edilen enerji, ürünün mevcut toplam enerji içeriğinin % 30'unu aşamaz. Linoleik asit (gliserit formunda) 1 g'dan az olmamalıdır. 3. Protein içeriği ve bileşimi Gıdada bulunan protein, ürünün toplam enerji içeriğinin %25'inden az ve %50'sinden fazlasını sağlamayacaktır. Proteinin kimyasal indeksi, Dünya Sağlık Örgütü tarafından 'Enerji ve protein gereksinimleri' bölümünde belirlenene eşit olacaktır. Ortak WHO/ FAO/UNU Toplantısının Raporu. Cenevre: Dünya Sağlık Örgütü, 1985 (WHO Teknik Rapor Serisi, 724): Amino asit gereksinimi modeli (g/100g protein) Sistin + metiyonin 1,7 Histidin 1,6 İzolösin 1,3 Lösin 1,9 Lizin 1,6 Fenilalanin + tirozin 1,9 Treonin 0,9 Triptofan 0,5 Valin 1,3 Kimyasal indeks; içindeki test proteininin her bir temel amino asidinin miktarı ile referans proteinin her bir karşılık gelen amino asidinin miktarı arasındaki oranların en küçüğü anlamına gelecektir."
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 51,
+    "name": "Kitosan",
+    "slug": "kitosan",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 22,
+        "annex": "Ek-1",
+        "item_no": 22,
+        "claim_text": "Kitosan normal kan kolesterol düzeyinin korunmasına katkıda bulunur.",
+        "condition_text": "Ürünün günlük tüketim miktarındaki kitosan miktarının 3 g olması gerekir. Tüketiciye, faydalı etkinin günde 3 g kitosan alınması ile sağlanacağı bilgisi verilir.",
+        "health_relation": "Normal kan LDL-kolesterol konsantrasyonlarının korunması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 52,
+    "name": "Klorür",
+    "slug": "klorur",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 23,
+        "annex": "Ek-1",
+        "item_no": 23,
+        "claim_text": "Klorür midede hidroklorik asit üretimi ile normal sindirime katkıda bulunur.",
+        "condition_text": "Üründeki klorür miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir. Beyan sodyum klorür kaynağından gelen klorür için kullanılamaz.",
+        "health_relation": "Midede hidroklorik asit üretimi ile normal sindirime katkıda bulunması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 90,
+    "name": "Koenzim Q10 (Ubikinol / Ubikinon)",
+    "slug": "koenzim-q10",
+    "regulatory_status": "UNDER_RESEARCH",
+    "summary": "Hücrelerin mitokondriyal elektron taşıma zincirinde görev alan, yağda çözünen endojen koenzim.",
+    "mechanism": "Mitokondride ATP sentezinde elektron taşıyıcısı olarak görev yapar ve hücre membranlarını lipid peroksidasyonuna karşı korur.",
+    "safety_warnings": "TİTCK onaylı resmi sağlık beyanı bulunmamaktadır. Kan sulandırıcı (varfarin) ve tansiyon ilaçlarıyla etkileşim gösterebilir.",
+    "official_claims": [],
+    "research_summaries": [
+      {
+        "id": 13,
+        "study_focus": "Mitokondriyal enerji üretimi (ATP), kardiyovasküler destek ve statin ilişkili kas yorgunluğu",
+        "evidence_level": "MODERATE",
+        "clinical_notes": "ESPEN micronutrient guideline. (Clin Nutr, 2022 Jun)",
+        "pubmed_reference": "https://pubmed.ncbi.nlm.nih.gov/35365361/"
+      },
+      {
+        "id": 14,
+        "study_focus": "Mitokondriyal enerji üretimi (ATP), kardiyovasküler destek ve statin ilişkili kas yorgunluğu",
+        "evidence_level": "MODERATE",
+        "clinical_notes": "Clinical evidence of coenzyme Q10 pretreatment for women with diminished ovarian reserve undergoing IVF/ICSI: a systematic review and meta-analysis. (Ann Med, 2024 Dec)",
+        "pubmed_reference": "https://pubmed.ncbi.nlm.nih.gov/39129455/"
+      },
+      {
+        "id": 15,
+        "study_focus": "Mitokondriyal enerji üretimi (ATP), kardiyovasküler destek ve statin ilişkili kas yorgunluğu",
+        "evidence_level": "MODERATE",
+        "clinical_notes": "Antioxidants and Fertility in Women with Ovarian Aging: A Systematic Review and Meta-Analysis. (Adv Nutr, 2024 Aug)",
+        "pubmed_reference": "https://pubmed.ncbi.nlm.nih.gov/39019217/"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Kolin",
+    "slug": "kolin",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 24,
+        "annex": "Ek-1",
+        "item_no": 24,
+        "claim_text": "Kolin normal homosistein metabolizmasına katkıda bulunur.",
+        "condition_text": "Ürünün bir porsiyonunun veya 100 gramının veya 100 mL’sinin en az 82.5 mg kolin içermesi gerekir.",
+        "health_relation": "Normal homosistein metabolizmasına katkısı"
+      },
+      {
+        "id": 25,
+        "annex": "Ek-1",
+        "item_no": 25,
+        "claim_text": "Kolin normal lipid metabolizmasına katkıda bulunur.",
+        "condition_text": "Ürünün bir porsiyonunun veya 100 gramının veya 100 mL’sinin en az 82.5 mg kolin içermesi gerekir.",
+        "health_relation": "Normal lipid metabolizmasına katkısı"
+      },
+      {
+        "id": 26,
+        "annex": "Ek-1",
+        "item_no": 26,
+        "claim_text": "Kolin normal karaciğer fonksiyonunun korunmasına katkıda bulunur.",
+        "condition_text": "Ürünün bir porsiyonunun veya 100 gramının veya 100 mL’sinin en az 82.5 mg kolin içermesi gerekir.",
+        "health_relation": "Normal karaciğer fonksiyonunun korunması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 54,
+    "name": "Kreatin",
+    "slug": "kreatin",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 45,
+        "annex": "Ek-1",
+        "item_no": 45,
+        "claim_text": "Kreatin kısa süreli, yüksek yoğunluklu egzersizlerin ardı ardına yapılmasında fiziksel performansı arttırır.",
+        "condition_text": "Ürünün günlük tüketim miktarındaki kreatin miktarının 3 g olması gerekir. Tüketiciye, faydalı etkinin günde 3 g kreatin alınması ile sağlanacağı bilgisi verilir. Bu beyan, sadece yüksek yoğunluklu egzersiz yapan yetişkinleri hedef alan ürünler için geçerlidir.",
+        "health_relation": "Kısa süreli, yüksek yoğunluklu, tekrarlayan egzersiz devrelerinde fiziksel performansın arttırılması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 55,
+    "name": "Krom",
+    "slug": "krom",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 27,
+        "annex": "Ek-1",
+        "item_no": 27,
+        "claim_text": "Krom normal makro besin ögeleri metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki üç değerlikli krom miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal makro besin ögeleri metabolizmasına katkısı"
+      },
+      {
+        "id": 28,
+        "annex": "Ek-1",
+        "item_no": 28,
+        "claim_text": "Krom normal kan glukoz düzeyinin korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki üç değerlikli krom miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal kan glukoz konsantrasyonunun korunması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 89,
+    "name": "Kurkumin (Zerdeçal Ekstresi)",
+    "slug": "kurkumin-zerdecal-ekstresi",
+    "regulatory_status": "UNDER_RESEARCH",
+    "summary": "Zerdeçal (Curcuma longa) rizomundan elde edilen, düşük oral biyoyararlanımı nedeniyle genellikle piperin veya lipozomal formlarla incelenen polifenol.",
+    "mechanism": "NF-κB sinyal yolağını ve COX-2 gibi pro-enflamatuar aracıları baskılayarak hücresel enflamasyon yanıtını modüle eder.",
+    "safety_warnings": "TİTCK onaylı resmi sağlık beyanı bulunmamaktadır. Safra kesesi taşı veya antikoagülan (kan sulandırıcı) kullanımı varsa hekime danışılmalıdır.",
+    "official_claims": [],
+    "research_summaries": [
+      {
+        "id": 10,
+        "study_focus": "Enflamatuar belirteçler, eklem konforu ve oksidatif stres",
+        "evidence_level": "MODERATE",
+        "clinical_notes": "Efficacy and Safety of Curcumin and Curcuma longa Extract in the Treatment of Arthritis: A Systematic Review and Meta-Analysis of Randomized Controlled Trial. (Front Immunol, 2022)",
+        "pubmed_reference": "https://pubmed.ncbi.nlm.nih.gov/35935936/"
+      },
+      {
+        "id": 11,
+        "study_focus": "Enflamatuar belirteçler, eklem konforu ve oksidatif stres",
+        "evidence_level": "MODERATE",
+        "clinical_notes": "Efficacy of Turmeric Extracts and Curcumin for Alleviating the Symptoms of Joint Arthritis: A Systematic Review and Meta-Analysis of Randomized Clinical Trials. (J Med Food, 2016 Aug)",
+        "pubmed_reference": "https://pubmed.ncbi.nlm.nih.gov/27533649/"
+      },
+      {
+        "id": 12,
+        "study_focus": "Enflamatuar belirteçler, eklem konforu ve oksidatif stres",
+        "evidence_level": "MODERATE",
+        "clinical_notes": "Influence of piperine on the pharmacokinetics of curcumin in animals and human volunteers. (Planta Med, 1998 May)",
+        "pubmed_reference": "https://pubmed.ncbi.nlm.nih.gov/9619120/"
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "name": "L-Teanin",
+    "slug": "l-teanin",
+    "regulatory_status": "UNDER_RESEARCH",
+    "summary": "Yeşil çay yapraklarında doğal olarak bulunan, sedasyon yaratmadan rahatlama ve odaklanma üzerindeki etkileri incelenen amino asit.",
+    "mechanism": "Kan-beyin bariyerini geçerek glutamat reseptörlerini modüle eder, GABA ve dopamin düzeylerini etkileyerek alfa dalga aktivitesini artırır.",
+    "safety_warnings": "TİTCK onaylı resmi sağlık beyanı bulunmamaktadır. Tansiyon düşürücü ilaçlarla birlikte kullanımında hekim görüşü alınmalıdır.",
+    "official_claims": [],
+    "research_summaries": [
+      {
+        "id": 16,
+        "study_focus": "Zihinsel odaklanma, alfa beyin dalgaları ve stres algısı",
+        "evidence_level": "LIMITED",
+        "clinical_notes": "Effects of L-Theanine Administration on Stress-Related Symptoms and Cognitive Functions in Healthy Adults: A Randomized Controlled Trial. (Nutrients, 2019 Oct 3)",
+        "pubmed_reference": "https://pubmed.ncbi.nlm.nih.gov/31623400/"
+      },
+      {
+        "id": 17,
+        "study_focus": "Zihinsel odaklanma, alfa beyin dalgaları ve stres algısı",
+        "evidence_level": "LIMITED",
+        "clinical_notes": "The combined effects of L-theanine and caffeine on cognitive performance and mood. (Nutr Neurosci, 2008 Aug)",
+        "pubmed_reference": "https://pubmed.ncbi.nlm.nih.gov/18681988/"
+      },
+      {
+        "id": 18,
+        "study_focus": "Zihinsel odaklanma, alfa beyin dalgaları ve stres algısı",
+        "evidence_level": "LIMITED",
+        "clinical_notes": "L-theanine, a natural constituent in tea, and its effect on mental state. (Asia Pac J Clin Nutr, 2008)",
+        "pubmed_reference": "https://pubmed.ncbi.nlm.nih.gov/18296328/"
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Laktaz enzimi",
+    "slug": "laktaz-enzimi",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 73,
+        "annex": "Ek-1",
+        "item_no": 73,
+        "claim_text": "Laktaz enzimi laktozu sindirme zorluğu olan bireylerde laktoz sindirimine yardımcı olur.",
+        "condition_text": "Sadece, en az 4500 FCC (Food Chemicals Codex) birimi laktaz enzimi içeren takviye edici gıdalarda yapılır. Hedef kitleye, laktoz içeren her öğünle birlikte tüketilmesi gerektiği bilgisi verilir.",
+        "health_relation": "Laktozun parçalanması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 57,
+    "name": "Laktuloz",
+    "slug": "laktuloz",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 74,
+        "annex": "Ek-1",
+        "item_no": 74,
+        "claim_text": "Laktuloz, bağırsaktan geçişin hızlanmasına katkıda bulunur.",
+        "condition_text": "Ürünün bir porsiyonundaki laktuloz miktarının 10 g olması gerekir. Tüketiciye, faydalı etkinin; günde tek seferde 10 g laktuloz alındığında sağlanacağı bilgisi verilir.",
+        "health_relation": "Bağırsaktan geçişin kısaltılması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 58,
+    "name": "Linoleik asit",
+    "slug": "linoleik-asit",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 75,
+        "annex": "Ek-1",
+        "item_no": 75,
+        "claim_text": "Linoleik asit normal kan kolesterol düzeyinin korunmasına katkıda bulunur.",
+        "condition_text": "Ürünün 100 gramı ve 100 kcal’sinin en az 1.5 g linoleik asit (LA) içermesi gerekir. Tüketiciye, faydalı etkinin günde 10g LA alındığında sağlanacağı bilgisi verilir.",
+        "health_relation": "Normal kan kolesterol konsantrasyonlarının korunması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 59,
+    "name": "Magnezyum",
+    "slug": "magnezyum",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 77,
+        "annex": "Ek-1",
+        "item_no": 77,
+        "claim_text": "Magnezyum yorgunluğun ve bitkinliğin azalmasına katkıda bulunur.",
+        "condition_text": "Üründeki magnezyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Yorgunluk ve bitkinliğin azalması"
+      },
+      {
+        "id": 78,
+        "annex": "Ek-1",
+        "item_no": 78,
+        "claim_text": "Magnezyum elektrolit dengesine katkıda bulunur.",
+        "condition_text": "Üründeki magnezyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Elektrolit dengesi"
+      },
+      {
+        "id": 79,
+        "annex": "Ek-1",
+        "item_no": 79,
+        "claim_text": "Magnezyum normal enerji oluşum metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki magnezyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Enerji oluşum metabolizması"
+      },
+      {
+        "id": 80,
+        "annex": "Ek-1",
+        "item_no": 80,
+        "claim_text": "Magnezyum sinir sisteminin normal işleyişine katkıda bulunur.",
+        "condition_text": "Üründeki magnezyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Sinir iletimi ve kalp kasının da dahil olduğu kas kasılımı"
+      },
+      {
+        "id": 81,
+        "annex": "Ek-1",
+        "item_no": 81,
+        "claim_text": "Magnezyum normal kas fonksiyonuna katkıda bulunur.",
+        "condition_text": "Üründeki magnezyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Sinir iletimi ve kalp kasının da dahil olduğu kas kasılımı"
+      },
+      {
+        "id": 82,
+        "annex": "Ek-1",
+        "item_no": 82,
+        "claim_text": "Magnezyum normal protein sentezine katkıda bulunur.",
+        "condition_text": "Üründeki magnezyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Protein sentezi"
+      },
+      {
+        "id": 83,
+        "annex": "Ek-1",
+        "item_no": 83,
+        "claim_text": "Magnezyum normal kemiklerin korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki magnezyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kemiklerin korunması"
+      },
+      {
+        "id": 84,
+        "annex": "Ek-1",
+        "item_no": 84,
+        "claim_text": "Magnezyum normal dişlerin korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki magnezyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Dişlerin korunması"
+      },
+      {
+        "id": 85,
+        "annex": "Ek-1",
+        "item_no": 85,
+        "claim_text": "Magnezyumun hücre bölünmesinde görevi vardır.",
+        "condition_text": "Üründeki magnezyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Hücre bölünmesi"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 60,
+    "name": "Mangan",
+    "slug": "mangan",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 86,
+        "annex": "Ek-1",
+        "item_no": 86,
+        "claim_text": "Mangan normal enerji oluşum metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki mangan miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal enerji oluşum metabolizmasına katkısı"
+      },
+      {
+        "id": 87,
+        "annex": "Ek-1",
+        "item_no": 87,
+        "claim_text": "Mangan normal kemiklerin korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki mangan miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kemiklerin korunması"
+      },
+      {
+        "id": 88,
+        "annex": "Ek-1",
+        "item_no": 88,
+        "claim_text": "Mangan bağ dokunun normal oluşumuna katkıda bulunur.",
+        "condition_text": "Üründeki mangan miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Bağ dokunun normal oluşumuna katkısı"
+      },
+      {
+        "id": 89,
+        "annex": "Ek-1",
+        "item_no": 89,
+        "claim_text": "Mangan hücrelerin oksidatif stresten korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki mangan miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Yağ asitlerinin metabolizması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 61,
+    "name": "Molibden",
+    "slug": "molibden",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 91,
+        "annex": "Ek-1",
+        "item_no": 91,
+        "claim_text": "Molibden kükürt içeren aminoasitlerin normal metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki molibden miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal amino asit metabolizmasına katkısı"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 88,
+    "name": "N-Asetil Sistein (NAC)",
+    "slug": "n-asetil-sistein-nac",
+    "regulatory_status": "UNDER_RESEARCH",
+    "summary": "L-sistein amino asidinin asetillenmiş formu olup vücudun temel endojen antioksidanı olan glutatyonun öncüsüdür.",
+    "mechanism": "Hücre içi sistein havuzunu artırarak glutatyon (GSH) biyosentezini hızlandırır ve serbest radikallerin nötralizasyonuna katılır.",
+    "safety_warnings": "TİTCK onaylı resmi sağlık beyanı bulunmamaktadır. Nitrogliserin ve kan sulandırıcı ilaçlarla birlikte kullanımında dikkatli olunmalıdır.",
+    "official_claims": [],
+    "research_summaries": [
+      {
+        "id": 7,
+        "study_focus": "Glutatyon sentezi, antioksidan kapasite ve solunum yolu mukolitik desteği",
+        "evidence_level": "STRONG",
+        "clinical_notes": "Effectiveness of N-acetylcysteine in autism spectrum disorders: A meta-analysis of randomized controlled trials. (Aust N Z J Psychiatry, 2021 Feb)",
+        "pubmed_reference": "https://pubmed.ncbi.nlm.nih.gov/32900213/"
+      },
+      {
+        "id": 8,
+        "study_focus": "Glutatyon sentezi, antioksidan kapasite ve solunum yolu mukolitik desteği",
+        "evidence_level": "STRONG",
+        "clinical_notes": "Efficacy of N-Acetylcysteine in Polycystic Ovary Syndrome: Systematic Review and Meta-Analysis. (Nutrients, 2025 Jan 14)",
+        "pubmed_reference": "https://pubmed.ncbi.nlm.nih.gov/39861414/"
+      },
+      {
+        "id": 9,
+        "study_focus": "Glutatyon sentezi, antioksidan kapasite ve solunum yolu mukolitik desteği",
+        "evidence_level": "STRONG",
+        "clinical_notes": "N-acetylcysteine Treatment in Chronic Obstructive Pulmonary Disease (COPD) and Chronic Bronchitis/Pre-COPD: Distinct Meta-analyses. (Arch Bronconeumol, 2024 May)",
+        "pubmed_reference": "https://pubmed.ncbi.nlm.nih.gov/38555190/"
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Niasin",
+    "slug": "niasin",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 92,
+        "annex": "Ek-1",
+        "item_no": 92,
+        "claim_text": "Niasin normal enerji oluşum metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki niasin miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal enerji oluşum metabolizmasına katkısı"
+      },
+      {
+        "id": 93,
+        "annex": "Ek-1",
+        "item_no": 93,
+        "claim_text": "Niasin sinir sisteminin normal işleyişine katkıda bulunur.",
+        "condition_text": "Üründeki niasin miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Sinir sisteminin işlevi"
+      },
+      {
+        "id": 94,
+        "annex": "Ek-1",
+        "item_no": 94,
+        "claim_text": "Niasin normal mukozanın korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki niasin miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal cilt ve mukozanın korunması"
+      },
+      {
+        "id": 95,
+        "annex": "Ek-1",
+        "item_no": 95,
+        "claim_text": "Niasin normal cildin korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki niasin miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal cilt ve mukozanın korunması"
+      },
+      {
+        "id": 96,
+        "annex": "Ek-1",
+        "item_no": 96,
+        "claim_text": "Niasin yorgunluk ve bitkinliğin azalmasına katkıda bulunur.",
+        "condition_text": "Üründeki niasin miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Yorgunluk ve bitkinliğin azalması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 81,
+    "name": "öğün yerini alan gıda",
+    "slug": "ogun-yerini-alan-gida",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 134,
+        "annex": "Ek-1",
+        "item_no": 134,
+        "claim_text": "değiştirmek kilo kaybından sonra kilonun korunmasına katkıda bulunur.",
+        "condition_text": "",
+        "health_relation": "Histidin 1,6 İzolösin 1,3 Lösin 1,9 Lizin 1,6 Fenilalanin + tirozin 1,9 Treonin 0,9 Triptofan 0,5 Valin 1,3 Kimyasal indeks; içindeki test proteininin her bir temel amino asidinin miktarı ile referans proteinin her bir karşılık gelen amino asidinin miktarı arasındaki oranların en küçüğü anlamına gelecektir. Kimyasal indeks referans proteinin %100'ünden düşükse, minimum protein seviyeleri buna uygun olarak artırılacaktır. Her durumda, proteinin kimyasal indeksi, referans proteinin %80'inden az olamaz. Her durumda, amino asitlerin eklenmesine yalnızca proteinlerin besin değerini iyileştirmek amacıyla ve yalnızca bu amaç için gerekli oranlarda izin verilir. 4. Vitaminler ve mineraller Bu Kılavuzun Ek-5’inde belirtilen öğün başına vitamin ve minerallerin beslenme referans değerlerinin miktarlarının en az %30'unu sağlamalıdır. Bu gereklilik florür, krom, klorür ve molibden için geçerli değildir. Gıdanın öğün başına sağladığı sodyum miktarı en az 172,5 mg olmalıdır. Gıdanın öğün başına sağladığı potasyum miktarı en az 500 mg olmalıdır.*** Talebi karşılamak için, tüketiciye yeterli günlük sıvı alımının sürdürülmesinin önemi ve ürünlerin yalnızca enerji kısıtlı bir diyetin parçası olarak kullanıma uygun olduğu ve diğer gıda maddelerinin böyle bir diyet için gerekli olduğu bilgileri verilmelidir."
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 63,
+    "name": "Oleik asit",
+    "slug": "oleik-asit",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 117,
+        "annex": "Ek-1",
+        "item_no": 117,
+        "claim_text": "Diyette doymuş yağların doymamış yağlarla yer değiştirmesi normal kan kolesterol düzeyinin korunmasına katkıda bulunur. Oleik asit bir doymamış yağdır.",
+        "condition_text": "Üründeki doymamış yağ miktarının, Ek-4’te yer alan “yüksek doymamış yağ” beyanı için geçerli koşulu karşılaması gerekir.",
+        "health_relation": "Normal kan LDL-kolesterol konsantrasyonlarının korunması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 64,
+    "name": "Pantotenik asit",
+    "slug": "pantotenik-asit",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 99,
+        "annex": "Ek-1",
+        "item_no": 99,
+        "claim_text": "Pantotenik asit normal enerji oluşum metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki pantotenik asit miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir",
+        "health_relation": "Enerji oluşum metabolizması"
+      },
+      {
+        "id": 100,
+        "annex": "Ek-1",
+        "item_no": 100,
+        "claim_text": "Pantotenik asit steroid hormonlarının, D vitamininin ve bazı sinir ileticilerin normal sentezi ve metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki pantotenik asit miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Steroid hormonlarının, D vitamininin ve bazı sinir ileticilerin sentezi ve metabolizması"
+      },
+      {
+        "id": 101,
+        "annex": "Ek-1",
+        "item_no": 101,
+        "claim_text": "Pantotenik asit yorgunluk ve bitkinliğin azalmasına katkıda bulunur.",
+        "condition_text": "Üründeki pantotenik asit miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Yorgunluk ve bitkinliğin azalması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 65,
+    "name": "Pektinler",
+    "slug": "pektinler",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 36,
+        "annex": "Ek-1",
+        "item_no": 36,
+        "claim_text": "Öğünün bir parçası olarak tüketilen pektin öğün sonrası kan glukoz artışının yavaşlamasına katkıda bulunur.",
+        "condition_text": "Üründeki pektin miktarının 10 g/porsiyon olması gerekir. Faydalı etkinin, öğünün bir parçası olarak günde 10 g pektin tüketildiğinde sağlanacağı ürünün etiketinde belirtilir. Bol su ile alınması tavsiye edilmeli, yetersiz miktarda sıvı ile alındığında veya yutma zorluğunda boğulma uyarısı ürünün etiketinde belirtilir.",
+        "health_relation": "Öğün sonrası glisemik yanıtta azalma"
+      },
+      {
+        "id": 102,
+        "annex": "Ek-1",
+        "item_no": 102,
+        "claim_text": "Pektinler normal kan kolesterol düzeyinin korunmasına katkıda bulunur.",
+        "condition_text": "Ürünün günlük tüketim miktarındaki pektinin 6 g olması gerekir. Tüketiciye, faydalı etkinin günde 6 g pektin alınması ile sağlanacağı bilgisi verilir. Yutma zorluğu olan bireylerde veya yetersiz sıvı ile alındığı durumlarda boğulma tehlikesi uyarısının yapılması ve pektinin mideye ulaşmasını sağlamak için bol su ile alınmasının tavsiye edilmesi gerekir.",
+        "health_relation": "Normal kan kolesterol konsantrasyonunun korunması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 66,
+    "name": "Potasyum",
+    "slug": "potasyum",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 108,
+        "annex": "Ek-1",
+        "item_no": 108,
+        "claim_text": "Potasyum sinir sisteminin normal işleyişine katkıda bulunur.",
+        "condition_text": "Üründeki potasyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kas ve nörolojik fonksiyon"
+      },
+      {
+        "id": 109,
+        "annex": "Ek-1",
+        "item_no": 109,
+        "claim_text": "Potasyum normal kas fonksiyonlarına katkıda bulunur.",
+        "condition_text": "Üründeki potasyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kas ve nörolojik fonksiyon"
+      },
+      {
+        "id": 110,
+        "annex": "Ek-1",
+        "item_no": 110,
+        "claim_text": "Potasyum normal kan basıncının korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki potasyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kan basıncı"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 67,
+    "name": "Prebiyotik bileşen",
+    "slug": "prebiyotik-bilesen",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 210,
+        "annex": "Ek-1",
+        "item_no": 210,
+        "claim_text": "Bu ürün prebiyotik bileşen içerir. Prebiyotik bileşenler, sindirim sistemini düzenlemeye ve bağışıklık sistemini desteklemeye yardımcı olan",
+        "condition_text": "Üründeki prebiyotik bileşen miktarının, en az 1,25 g/porsiyon, en fazla 3,75 g/porsiyon olması gerekir.",
+        "health_relation": "Bağışıklık sisteminin normal fonksiyonu probiyotik mikroorganizmaların bağırsakta gelişimini ve yaşamını destekler. Tablo: Kilo Kontrolü için öğün yerini alan gıdalara ilişkin vitamin ve mineral günlük referans alım değerleri."
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 68,
+    "name": "Probiyotik mikroorganizma",
+    "slug": "probiyotik-mikroorganizma",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 209,
+        "annex": "Ek-1",
+        "item_no": 209,
+        "claim_text": "Bu ürün probiyotik mikroorganizma içerir. Probiyotik mikroorganizmalar sindirim sistemini düzenlemeye ve bağışıklık sistemini desteklemeye yardımcı olur.",
+        "condition_text": "Ürünün en az 1.0x106 kob/g canlı probiyotik mikroorganizma içermesi gerekir.",
+        "health_relation": "Bağışıklık sisteminin normal fonksiyonu"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 69,
+    "name": "Protein",
+    "slug": "protein",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 111,
+        "annex": "Ek-1",
+        "item_no": 111,
+        "claim_text": "Protein kas kütlesinin artışına katkıda bulunur.",
+        "condition_text": "Üründeki protein miktarının Ek-4’te yer alan protein ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir",
+        "health_relation": "Kas kütlesinin korunması ya da artışı"
+      },
+      {
+        "id": 112,
+        "annex": "Ek-1",
+        "item_no": 112,
+        "claim_text": "Protein kas kütlesinin korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki protein miktarının Ek-4’te yer alan protein ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir",
+        "health_relation": "Kas kütlesinin korunması ya da artışı"
+      },
+      {
+        "id": 113,
+        "annex": "Ek-1",
+        "item_no": 113,
+        "claim_text": "Protein normal kemiklerin korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki protein miktarının Ek-4’te yer alan protein ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir",
+        "health_relation": "Normal kemiklerin korunması"
+      },
+      {
+        "id": 232,
+        "annex": "Ek-3",
+        "item_no": 9,
+        "claim_text": "Protein çocuklarda normal büyüme ve kemik gelişimi için gereklidir.",
+        "condition_text": "Üründeki protein miktarının Ek-4’te yer alan protein ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": ""
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 70,
+    "name": "Riboflavin (B2 Vitamini)",
+    "slug": "riboflavin-b2-vitamini",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 119,
+        "annex": "Ek-1",
+        "item_no": 119,
+        "claim_text": "Riboflavin (B2 Vitamini) normal enerji oluşum metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki riboflavin miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal enerji oluşum metabolizmasına katkısı"
+      },
+      {
+        "id": 120,
+        "annex": "Ek-1",
+        "item_no": 120,
+        "claim_text": "Riboflavin (B2 Vitamini) sinir sisteminin normal işleyişine katkıda bulunur.",
+        "condition_text": "Üründeki riboflavin miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal sinir sistemi fonksiyonunun korunması"
+      },
+      {
+        "id": 121,
+        "annex": "Ek-1",
+        "item_no": 121,
+        "claim_text": "Riboflavin (B2 Vitamini) normal mukozanın korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki riboflavin miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal cilt ve mukozanın korunması"
+      },
+      {
+        "id": 122,
+        "annex": "Ek-1",
+        "item_no": 122,
+        "claim_text": "Riboflavin (B2 Vitamini) normal kırmızı kan hücrelerinin korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki riboflavin miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal kırmızı kan hücrelerinin korunması"
+      },
+      {
+        "id": 123,
+        "annex": "Ek-1",
+        "item_no": 123,
+        "claim_text": "Riboflavin (B2 Vitamini) normal cildin korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki riboflavin miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal cilt ve mukozanın korunması"
+      },
+      {
+        "id": 124,
+        "annex": "Ek-1",
+        "item_no": 124,
+        "claim_text": "Riboflavin (B2 Vitamini) normal görme yetisinin korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki riboflavin miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal görme yetisinin korunması"
+      },
+      {
+        "id": 125,
+        "annex": "Ek-1",
+        "item_no": 125,
+        "claim_text": "Riboflavin (B2 Vitamini) demirin normal metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki riboflavin miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Demirin normal metabolizmasına katkısı"
+      },
+      {
+        "id": 126,
+        "annex": "Ek-1",
+        "item_no": 126,
+        "claim_text": "Riboflavin (B2 Vitamini) hücrelerin oksidatif stresten korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki riboflavin miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "DNA,proteinler ve lipitlerin oksidatif hasardan korunması"
+      },
+      {
+        "id": 127,
+        "annex": "Ek-1",
+        "item_no": 127,
+        "claim_text": "Riboflavin (B2 Vitamini) yorgunluk ve bitkinliğin azalmasına katkıda bulunur.",
+        "condition_text": "Üründeki riboflavin miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Yorgunluk ve bitkinliğin azalması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 83,
+    "name": "Şeker ikameleri (yoğun tatlandırıcılar; ksilitol, sorbitol, mannitol, maltitol, laktilol, izomalt, eritritol, sukraloz ve polidekstroz; D- tagatoz ve izomaltuloz",
+    "slug": "seker-ikameleri-yogun-tatlandiricilar-ksilitol-sorbitol-mannitol-maltitol-laktilol-izomalt-eritritol-sukraloz-ve-polidekstroz-d-tagatoz-ve-izomaltuloz",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 34,
+        "annex": "Ek-1",
+        "item_no": 34,
+        "claim_text": "Şeker* yerine…(şeker ikamesinin adı)… içeren gıdaların/içeceklerin tüketilmesi, şeker* içeren gıdalara/içeceklere göre tüketim sonrası kan glukoz artışının daha düşük olmasını sağlar. *D-tagatoz ve izomaltuloz için “başka şekerler” olarak okunur.",
+        "condition_text": "Üründeki veya içeceklerdeki şeker ikameleri, örn. Ksilitol, sorbitol, mannitol, maltitol, laktilol, izomalt, eritritol, sukraloz veya polidekstroz veya bu şekerlerin kombinasyonunun Ek-4’te yer alan azaltılmış şeker beyanı için geçerli olan koşulu karşılaması gerekir. D-tagatoz ve izomaltuloz için Ek-4’te yer alan azaltılmış şeker beyanı için geçerli olan eşdeğer miktarda şekeri ikame etmiş olması gerekir. ÖRNEK: 1-Şeker yerine sorbitol içeren ürünlerin/içeceklerin tüketilmesi, şeker* içeren ürünlere/içeceklere göre tüketim sonrası kan glukoz artışının daha düşük olmasını sağlar. 2- Başka şeker yerine d-tagatoz içeren ürünlerin/içeceklerin tüketilmesi, başka şeker içeren ürünlere/içeceklere göre tüketim sonrası kan glukoz artışının daha düşük olmasını sağlar.",
+        "health_relation": "Yemek sonrası glisemik yanıtta azalma"
+      },
+      {
+        "id": 35,
+        "annex": "Ek-1",
+        "item_no": 35,
+        "claim_text": "Şeker* yerine…(şeker ikamesinin adı)… içeren gıdaların/içeceklerin tüketilmesi,diş mineralizasyonunun korunmasına katkıda bulunur.” *D-tagatoz ve izomaltuloz için “diğer şekerler” olarak okunur.",
+        "condition_text": "Üründeki veya içeceklerdeki şeker plak pH’sını 5,7’ye düşürür. D-tagatoz ve izomaltuloz için Ek-4’te yer alan azaltılmış şeker beyanı için geçerli olan eşdeğer miktarda şekeri ikame etmiş olması gerekir. Şeker ikameleri, Ksilitol, sorbitol, mannitol, maltitol, laktilol, izomalt, eritritol, sukraloz veya polidekstroz;D-tagatoz ve izomaltuloz veya bunların kombinasyonundan olan yoğun tatlandırıcılardır. Üründe veya içeceklerde şekerin yerini alan şeker ikamelerinin, ürün veya içeceğin tüketiminden itibaren 30 dakikaya kadar plak pH’sını 5,7’ye düşürmemesi gerekir.",
+        "health_relation": "Diş mineralizasyonunun önlenerek, diş mineralizayonunun korunması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 84,
+    "name": "Şeker pancarı lifi",
+    "slug": "seker-pancari-lifi",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 208,
+        "annex": "Ek-1",
+        "item_no": 208,
+        "claim_text": "Şeker pancarı lifi dışkı hacminin artmasına katkıda bulunur.",
+        "condition_text": "Üründeki lif miktarının, Ek-4’te yer alan “yüksek lif” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Dışkı hacminin artması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 85,
+    "name": "Şekersiz sakız",
+    "slug": "sekersiz-sakiz",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 136,
+        "annex": "Ek-1",
+        "item_no": 136,
+        "claim_text": "Şekersiz sakız, diş mineralizasyonunun korunmasına katkıda bulunur.",
+        "condition_text": "Sakızdaki şeker miktarının Ek-4’te yer alan şekersiz ile ilgili beyan için geçerli olan koşulu karşılaması gerekir. Tüketiciye faydalı etkinin yiyecek ve içecek tüketiminden sonra en az 20 dakika çiğneme ile sağlanacağı bilgisi verilir.",
+        "health_relation": "Diş mineralizasyonunun korunması"
+      },
+      {
+        "id": 137,
+        "annex": "Ek-1",
+        "item_no": 137,
+        "claim_text": "Şekersiz sakız plak asitlerinin nötralizasyonuna katkıda bulunur.",
+        "condition_text": "Sakızdaki şeker miktarının Ek-4’te yer alan şekersiz ile ilgili beyan için geçerli olan koşulu karşılaması gerekir. Tüketiciye faydalı etkinin yiyecek ve içecek tüketiminden sonra en az 20 dakika çiğneme ile sağlanacağı bilgisi verilir.",
+        "health_relation": "Plak asitlerinin nötralizasyonu"
+      },
+      {
+        "id": 138,
+        "annex": "Ek-1",
+        "item_no": 138,
+        "claim_text": "Şekersiz sakız ağız kuruluğunun azalmasına katkıda bulunur.",
+        "condition_text": "Sakızdaki şeker miktarının Ek-4’te yer alan şekersiz ile ilgili beyan için geçerli olan koşulu karşılaması gerekir. Tüketiciye faydalı etkinin yiyecek ve içecek tüketiminden sonra en az 20 dakika çiğneme ile sağlanacağı bilgisi verilir.",
+        "health_relation": "Ağız kuruluğunun azalması"
+      },
+      {
+        "id": 222,
+        "annex": "Ek-2",
+        "item_no": 12,
+        "claim_text": "Şekersiz sakız plak asitlerinin nötralize edilmesine yardımcı olur. Plak asitleri diş çürüğü gelişimi için bir risk faktörüdür.",
+        "condition_text": "Tüketiciye, faydalı etkinin yemeklerden sonra günde en az 3 kez 2-3 g şekersiz sakızın 20 dakika çiğnendiğinde sağlanacağı bilgisi verilir. Ek-4’te yer alan ‘şekersiz’ beslenme beyanı koşuluna uygun olması gerekir.",
+        "health_relation": ""
+      },
+      {
+        "id": 223,
+        "annex": "Ek-2",
+        "item_no": 13,
+        "claim_text": "Şekersiz sakız diş demineralizasyonunun azalmasına yardımcı olur. Diş demineralizasyonu diş çürüğü gelişimi için bir risk faktörüdür.",
+        "condition_text": "Tüketiciye, faydalı etkinin yemeklerden sonra günde en az 3 kez 2-3 g şekersiz sakızın 20 dakika çiğnendiğinde sağlanacağı bilgisi verilir. Ek-4’te yer alan ‘şekersiz’ beslenme beyanı koşuluna uygun olması gerekir.",
+        "health_relation": ""
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 71,
+    "name": "Selenyum",
+    "slug": "selenyum",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 129,
+        "annex": "Ek-1",
+        "item_no": 129,
+        "claim_text": "Selenyum normal saçın korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki selenyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir",
+        "health_relation": "Normal saçın korunması"
+      },
+      {
+        "id": 130,
+        "annex": "Ek-1",
+        "item_no": 130,
+        "claim_text": "Selenyum normal tırnakların korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki selenyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Normal tırnakların korunması"
+      },
+      {
+        "id": 131,
+        "annex": "Ek-1",
+        "item_no": 131,
+        "claim_text": "Selenyum bağışıklık sisteminin normal fonksiyonuna katkıda bulunur.",
+        "condition_text": "Üründeki selenyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Bağışıklık sisteminin normal fonksiyonunun korunması"
+      },
+      {
+        "id": 132,
+        "annex": "Ek-1",
+        "item_no": 132,
+        "claim_text": "Selenyum normal tiroit fonksiyonuna katkıda bulunur.",
+        "condition_text": "",
+        "health_relation": "Üründeki selenyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir."
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 72,
+    "name": "Selenyum Kilo kontrolü için",
+    "slug": "selenyum-kilo-kontrolu-icin",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 133,
+        "annex": "Ek-1",
+        "item_no": 133,
+        "claim_text": "Selenyum hücrelerin oksidatif stresten korunmasına katkıda bulunur. Enerjisi kısıtlı bir diyetin günlük bir öğününü, öğün yerini alan gıda ile",
+        "condition_text": "",
+        "health_relation": "Üründeki selenyum miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir. Bu beyanı kullanabilmek için ürünün aşağıdaki şartları sağlaması gerekir: 1. Enerji İçeriği Enerji içeriği öğün başına 200 kcal'den (840 kJ) az ve 250 kcal'den (1046KJ) fazla olmamalıdır.** 2. Yağ içeriği ve bileşimi Yağdan elde edilen enerji, ürünün mevcut toplam enerji içeriğinin %30'unu aşamaz. Linoleik asit (gliserit formunda) 1 g'dan az olmamalıdır. 3. Protein içeriği ve bileşimi Gıdada bulunan protein, ürünün toplam enerji içeriğinin %25'inden az ve %50'sinden fazlasını sağlamayacaktır. Proteinin kimyasal indeksi, Dünya Sağlık Örgütü tarafından 'Enerji ve protein gereksinimleri' bölümünde belirlenene eşit olacaktır. Ortak WHO/FAO/UNU Toplantısının Raporu. Cenevre: Dünya Sağlık Örgütü, 1985 (WHO Teknik Rapor Serisi, 724): Amino asit gereksinimi modeli (g/100g protein) Sistin + metiyonin 1,7"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 73,
+    "name": "Sodyumu düşük veya azaltılmış gıdalar",
+    "slug": "sodyumu-dusuk-veya-azaltilmis-gidalar",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 115,
+        "annex": "Ek-1",
+        "item_no": 115,
+        "claim_text": "Sodyum tüketiminin azaltılması normal kan basıncının korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki sodyum/tuz miktarının en az Ek-4’te yer alan düşük veya azaltılmış sodyum/tuz beyan koşullarından birini karşılaması gerekir.",
+        "health_relation": "Normal kan basıncının korunması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 74,
+    "name": "Tekli ve/veya çoklu doymamış yağ asitleri",
+    "slug": "tekli-ve-veya-coklu-doymamis-yag-asitleri",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 118,
+        "annex": "Ek-1",
+        "item_no": 118,
+        "claim_text": "Diyette doymuş yağların doymamış yağlarla yer değiştirmesi normal kan kolesterol düzeyinin korunmasına katkıda bulunur.",
+        "condition_text": "Üründeki doymamış yağ miktarının Ek-4’te yer alan “yüksek doymamış yağ” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Gıda ve diyetlerdeki doymuş yağ asidi karışımlarının doymamış yağ asidi karışımlarıyla değiştirilmesi ve normal kan LDL kolesterol konsantrasyonlarının korunması"
+      },
+      {
+        "id": 214,
+        "annex": "Ek-2",
+        "item_no": 4,
+        "claim_text": "Diyette doymuş yağlar ile doymamış yağların değiştirilmesi kan kolesterol seviyesini azaltır/düşürür. Yüksek kolesterol koroner kalp hastalıklarının gelişiminde bir risk faktörüdür.",
+        "condition_text": "Üründeki doymamış yağ miktarını, Ek-4’te yer alan “yüksek doymamış yağ” beyanı karbonhidratlar için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": ""
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 75,
+    "name": "Tiamin (B1 vitamini)",
+    "slug": "tiamin-b1-vitamini",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 140,
+        "annex": "Ek-1",
+        "item_no": 140,
+        "claim_text": "Tiamin (B1 vitamini) normal enerji oluşum metabolizmasına katkıda bulunur.",
+        "condition_text": "Üründeki tiamin miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Enerji oluşum metabolizması"
+      },
+      {
+        "id": 141,
+        "annex": "Ek-1",
+        "item_no": 141,
+        "claim_text": "Tiamin (B1 vitamini) sinir sisteminin normal işleyişine katkıda bulunur.",
+        "condition_text": "Üründeki tiamin miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Sinir sisteminin işlevi"
+      },
+      {
+        "id": 142,
+        "annex": "Ek-1",
+        "item_no": 142,
+        "claim_text": "Tiamin (B1 vitamini) kalbin normal fonksiyonuna katkıda bulunur.",
+        "condition_text": "Üründeki tiamin miktarının Ek-4’te yer alan vitamin ve/veya mineraller ile ilgili en az “kaynak” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Kalp fonksiyonu"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 76,
+    "name": "Yulaf beta-glukanı",
+    "slug": "yulaf-beta-glukani",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 218,
+        "annex": "Ek-2",
+        "item_no": 8,
+        "claim_text": "Yulaf beta-glukanı kan kolesterolünü azaltır/düşürür. Yüksek kolesterol koroner kalp hastalığının gelişiminde bir risk faktörüdür.",
+        "condition_text": "Tüketiciye, faydalı etkinin günde 3 g yulaf beta-glukanları alındığında sağlanacağı bilgisi verilir. Ürünün bir porsiyonunun en az 1 g yulaf beta-glukanı içermesi gerekir.",
+        "health_relation": ""
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 77,
+    "name": "Yulaf tanesi lifi",
+    "slug": "yulaf-tanesi-lifi",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 97,
+        "annex": "Ek-1",
+        "item_no": 97,
+        "claim_text": "Yulaf tanesi lifi dışkı hacminin artmasına katkıda bulunur.",
+        "condition_text": "Üründeki lif miktarının Ek-4’te yer alan “yüksek lif” beyanı için geçerli olan koşulu karşılaması gerekir.",
+        "health_relation": "Dışkı hacminin artması"
+      }
+    ],
+    "research_summaries": []
+  },
+  {
+    "id": 78,
+    "name": "Zeytinyağı polifenolleri",
+    "slug": "zeytinyagi-polifenolleri",
+    "regulatory_status": "APPROVED_CLAIM",
+    "summary": null,
+    "mechanism": null,
+    "safety_warnings": null,
+    "official_claims": [
+      {
+        "id": 98,
+        "annex": "Ek-1",
+        "item_no": 98,
+        "claim_text": "Zeytinyağı polifenolleri kan lipidlerinin oksidatif stresten korunmasına katkıda bulunur.",
+        "condition_text": "Ürünün 20 gramının en az 5 mg hidroksitirosol ve türevlerini (örneğin oleuropein kompleksi ve tirosol) içermesi gerekir. Tüketiciye, faydalı etkinin günde 20 g zeytinyağı alındığında sağlanacağı bilgisi verilir.",
+        "health_relation": "LDL partiküllerini oksidatif hasardan koruma"
+      }
+    ],
+    "research_summaries": []
+  }
+]
